@@ -20,6 +20,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .choices{display:grid;gap:22px;margin-top:44px}
 .choices.two{grid-template-columns:1fr 1fr}
 .choices.three{grid-template-columns:repeat(3,1fr)}
+.choices.four{grid-template-columns:1fr 1fr}
 .choice{position:relative;display:flex;flex-direction:column;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:30px;color:#fff;transition:.25s}
 .choice:hover{background:rgba(63,167,168,.16);border-color:var(--teal-l);transform:translateY(-4px)}
 .choice .num{font-family:"Space Grotesk";color:var(--teal-l);font-size:13px;letter-spacing:2px;font-weight:600}
@@ -53,4 +54,4 @@ section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px s
 .stat span{font-size:13px;color:#C9D3E0}
 .awards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 footer{text-align:center;padding:30px;color:var(--muted);font-size:14px}
-@media(max-width:900px){.choices.two,.choices.three,.awards{grid-template-columns:1fr}.roles,.stats{grid-template-columns:1fr 1fr}.crumbs{gap:12px;font-size:13px}}
+@media(max-width:900px){.choices.two,.choices.three,.choices.four,.awards{grid-template-columns:1fr}.roles,.stats{grid-template-columns:1fr 1fr}.crumbs{gap:12px;font-size:13px}}

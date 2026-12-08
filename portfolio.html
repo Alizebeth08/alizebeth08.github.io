@@ -405,6 +405,22 @@ body.on-project #project-view{display:block}
   .arrow{transform:rotate(90deg);height:44px}
   .vbox .mv{height:380px}
 }
+
+/* LEADERSHIP BLOCKS */
+.lead-box{background:var(--ink);color:#fff;border-radius:var(--radius);padding:36px;margin:0 0 72px;position:relative;overflow:hidden;scroll-margin-top:80px}
+.lead-box .kicker{color:var(--teal-l)}
+.lead-box h3{color:#fff;font-size:28px;margin-bottom:8px}
+.lead-box>p{color:#C9D3E0;max-width:760px}
+.lead-path{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0;align-items:center}
+.lead-path span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:8px 12px;font-size:13px;color:#C9D3E0}
+.lead-path span b{display:block;color:#fff;font-size:14px}
+.lead-path span.now{border-color:var(--teal-l);background:rgba(63,167,168,.18)}
+.lead-path i{color:var(--teal-l);font-style:normal}
+.lead-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+.lead-grid div{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px}
+.lead-grid h4{color:#fff;font-size:16px;margin-bottom:6px}
+.lead-grid p{color:#C9D3E0;font-size:14px}
+@media (max-width:900px){.lead-grid{grid-template-columns:1fr}.lead-box{padding:24px}}
 </style>
 </head>
 <body>
@@ -487,6 +503,27 @@ body.on-project #project-view{display:block}
       <div class="vwrap">
         <div class="vbox"><div class="mv" data-ui="full" data-model="frc-gearbox" role="img" aria-label="3D model: FRC drivetrain gearbox"></div></div>
         <div class="vcap">Drivetrain gearbox · Onshape · <a href="https://cad.onshape.com/documents/dc6cc7c91c33ae63e868e553/w/f9648cbe1808704704fca734/e/a0e98ab3b9e564a34486df37">open in Onshape ↗</a></div>
+      </div>
+    </div>
+
+    <div class="lead-box" id="xsharc-leadership">
+      <div class="kicker">Leadership</div>
+      <h3>Four seasons, four levels of responsibility</h3>
+      <p>Each year in robotics I took on more responsibility for other people: first for my own work, then for a department, then for the team’s captains, and now for the next generation of members.</p>
+      <div class="lead-path">
+        <span><b>2022–23</b>Electronics member · Team #8151 Wildfire</span><i>→</i>
+        <span><b>2023–24</b>Electronics member · X-SHARC</span><i>→</i>
+        <span><b>2024–25</b>Head of Electronics (captain)</span><i>→</i>
+        <span><b>2025–26</b>Captain advisor</span><i>→</i>
+        <span class="now"><b>2026–</b>Mentor</span>
+      </div>
+      <div class="lead-grid">
+        <div><h4>Leading a department</h4><p>As electronics captain I led the electronics department of a 40-member team in the season we competed at the FIRST Championship in Houston, USA.</p></div>
+        <div><h4>Owning the system</h4><p>I planned the robot’s swerve-drive electronics layout: eight Falcon 500 motors, four CANcoders, the RoboRIO, power distribution and battery.</p></div>
+        <div><h4>Calm under pressure</h4><p>At the FIRST Championship in Houston, a problem came up with the robot’s electronics while the team was still waiting in line to enter. I fixed it where we stood, in the middle of the street.</p></div>
+        <div><h4>Teaching others</h4><p>I train new members in CAD, robot electronics and fault-finding.</p></div>
+        <div><h4>Advising, then mentoring</h4><p>After my captain year I became captain advisor, and this season I am a mentor of the team.</p></div>
+        <div><h4>Beyond the team</h4><p>At USEV Maker Day (May 2024) I mentored primary school pupils in technology and robotics.</p></div>
       </div>
     </div>
 
@@ -830,6 +867,24 @@ body.on-project #project-view{display:block}
         <div><h4>Today</h4><p>Entered in TEKNOFEST 2026’s <b>Technologies for the Benefit of Humanity</b> competition. Next we want to train it on more data and adapt it to other kinds of disaster.</p></div>
       </div>
       <p style="margin-top:18px"><a class="btn-sm" href="https://youtu.be/bsu674EUA4Q" target="_blank" rel="noopener">▶ Watch the project video</a></p>
+    </div>
+
+    <div class="lead-box" id="lifeguardml-leadership" style="margin-top:40px;margin-bottom:0">
+      <div class="kicker">Leadership</div>
+      <h3>From an idea to a team</h3>
+      <p>LifeguardML is the one project I started myself, and keeping it alive meant building and leading a team around it.</p>
+      <div class="lead-path">
+        <span><b>Middle school</b>The idea</span><i>→</i>
+        <span><b>9th grade</b>Started with a friend</span><i>→</i>
+        <span><b>2023</b>Bronze League, InnoVators Pitch</span><i>→</i>
+        <span><b>New team</b>Formed and led 3 people</span><i>→</i>
+        <span class="now"><b>2026</b>TEKNOFEST entry</span>
+      </div>
+      <div class="lead-grid">
+        <div><h4>Taking the initiative</h4><p>Nobody assigned this project. I turned an idea I had in middle school into a working system and pitched it to judges.</p></div>
+        <div><h4>Rebuilding the team</h4><p>When my teammate graduated, I did not let the project stop: I formed a new three-person team to take it further.</p></div>
+        <div><h4>Dividing the work</h4><p>I lead planning and coordination, build the AI together with Çınar, and Ömer handles applications and outreach.</p></div>
+      </div>
     </div>
   </div>
 </section>
