@@ -424,9 +424,9 @@ body.on-project #project-view{display:block}
 
 .lz{margin-top:30px}
 .lz-row{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;margin:34px 0}
-.lz-row.rev .lz-pic{order:2}
-.lz-pic{margin:0;background:#fff;padding:10px 10px 0;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.4);transform:rotate(-2.5deg);transition:transform .35s;max-width:420px;justify-self:center}
-.lz-row.rev .lz-pic{transform:rotate(2.5deg)}
+.lz-row.rev .lz-old{order:2}
+.lz-old{margin:0;background:#fff;padding:10px 10px 0;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.4);transform:rotate(-2.5deg);transition:transform .35s;max-width:420px;justify-self:center}
+.lz-row.rev .lz-old{transform:rotate(2.5deg)}
 .lz-pic:hover{transform:rotate(0) scale(1.03)}
 .lz-pic img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
 .lz-pic figcaption{color:var(--ink);font-family:"Space Grotesk";font-weight:600;font-size:14px;text-align:center;padding:10px 4px 12px}
@@ -435,17 +435,32 @@ body.on-project #project-view{display:block}
 .lz-card h4{color:#fff;font-size:18px;margin-bottom:6px}
 .lz-card p{color:#C9D3E0;font-size:15px}
 .lz-card.y{border-left-color:#FFD166}.lz-card.o{border-left-color:#EF8354}.lz-card.p{border-left-color:#7B8CDE}
-@media(max-width:900px){.lz-row{grid-template-columns:1fr;gap:22px}.lz-row.rev .lz-pic{order:0}}
+@media(max-width:900px){.lz-row{grid-template-columns:1fr;gap:22px}.lz-row.rev .lz-old{order:0}}
 
 .dk-top{display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center;margin-bottom:22px}
-.dk-pic{margin:0;background:#fff;padding:10px 10px 0;border-radius:10px;box-shadow:0 16px 36px rgba(15,30,51,.22);transform:rotate(2.5deg);transition:transform .35s;max-width:300px;justify-self:center}
+.dk-old{margin:0;background:#fff;padding:10px 10px 0;border-radius:10px;box-shadow:0 16px 36px rgba(15,30,51,.22);transform:rotate(2.5deg);transition:transform .35s;max-width:300px;justify-self:center}
 .dk-pic:hover{transform:rotate(0) scale(1.03)}
 .dk-pic img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
 .dk-pic figcaption{font-family:"Space Grotesk";font-weight:600;font-size:14px;text-align:center;padding:10px 4px 12px;color:var(--ink)}
 @media(max-width:900px){.dk-top{grid-template-columns:1fr}}
 
-.lz-pic,.lz-row.rev .lz-pic,.dk-pic{transform:none}
+.lz-pic,.lz-row.rev .lz-pic,.dk-old{transform:none}
 .lz-pic:hover,.dk-pic:hover{transform:translateY(-3px)}
+
+/* hover-caption photos (same style as the Houston photo) */
+.hp{position:relative;margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.15);box-shadow:0 18px 44px rgba(10,21,38,.28);cursor:pointer;outline:none;background:#0F1E33}
+.hp img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.hp-cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;background:linear-gradient(180deg,rgba(10,21,38,0) 30%,rgba(10,21,38,.92) 80%);color:#fff;opacity:0;transition:opacity .4s}
+.hp-cap .hp-tag{font-family:"Space Grotesk";font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#3FA7A8;font-weight:600}
+.hp-cap p{font-size:15px;line-height:1.5;margin-top:6px;color:#fff;transform:translateY(10px);transition:transform .45s}
+.hp:hover .hp-cap,.hp:focus .hp-cap{opacity:1}
+.hp:hover .hp-cap p,.hp:focus .hp-cap p{transform:none}
+.hp:hover img,.hp:focus img{transform:scale(1.04)}
+.hp-hint{font-size:13px;color:#8A97A8;text-align:center;margin-top:10px}
+.sq img{aspect-ratio:1/1}.pt img{aspect-ratio:3/4}.ls img{aspect-ratio:4/3}
+.lz-row .hp{max-width:420px;justify-self:center;width:100%}.lz-row.rev .hp{order:2}
+.dk-top .hp{max-width:300px;justify-self:center;width:100%}
+@media(max-width:900px){.lz-row.rev .hp{order:0}}
 </style>
 </head>
 <body>
@@ -543,9 +558,9 @@ body.on-project #project-view{display:block}
         <span class="now"><b>2026–</b>Mentor</span>
       </div>
       <div class="lz">
-        <div class="lz-row"><figure class="lz-pic"><img src="img/frc-lead/wiring.jpg" alt="Alize Güngör: wiring the robot in the workshop" loading="lazy"><figcaption>🔧 Wiring the robot in the workshop</figcaption></figure><div class="lz-txt"><div class="lz-card y"><h4>Leading a department</h4><p>As electronics captain I led the electronics department of a 40-member team in the season we competed at the FIRST Championship in Houston, USA.</p></div><div class="lz-card t"><h4>Owning the system</h4><p>I planned the robot’s swerve-drive electronics layout: eight Falcon 500 motors, four CANcoders, the RoboRIO, power distribution and battery.</p></div></div></div>
-        <div class="lz-row rev"><figure class="lz-pic"><img src="img/frc-lead/pits.jpg" alt="Alize Güngör: in the pits at a competition" loading="lazy"><figcaption>🏁 In the pits at a competition</figcaption></figure><div class="lz-txt"><div class="lz-card o"><h4>Calm under pressure</h4><p>At the FIRST Championship in Houston, a problem came up with the robot’s electronics while the team was still waiting in line to enter. I fixed it where we stood, in the middle of the street.</p></div><div class="lz-card p"><h4>Teaching others</h4><p>I train new members in CAD, robot electronics and fault-finding.</p></div></div></div>
-        <div class="lz-row"><figure class="lz-pic"><img src="img/frc-lead/pits-check.jpg" alt="Alize Güngör: checking the robot in the pits" loading="lazy"><figcaption>🔍 Checking the robot in the pits</figcaption></figure><div class="lz-txt"><div class="lz-card t"><h4>Advising, then mentoring</h4><p>After my captain year I became captain advisor, and this season I am a mentor of the team.</p></div></div></div>
+        <div class="lz-row"><figure class="hp sq" tabindex="0"><img src="img/frc-lead/wiring.jpg" alt="Alize Güngör wiring the robot's electronics in the workshop" loading="lazy"><figcaption class="hp-cap"><span class="hp-tag">X-SHARC · Workshop</span><p>Wiring the robot’s electronics: power distribution, motor controllers and the RoboRIO.</p></figcaption></figure><div class="lz-txt"><div class="lz-card y"><h4>Leading a department</h4><p>As electronics captain I led the electronics department of a 40-member team in the season we competed at the FIRST Championship in Houston, USA.</p></div><div class="lz-card t"><h4>Owning the system</h4><p>I planned the robot’s swerve-drive electronics layout: eight Falcon 500 motors, four CANcoders, the RoboRIO, power distribution and battery.</p></div></div></div>
+        <div class="lz-row rev"><figure class="hp pt" tabindex="0"><img src="img/frc-lead/pits.jpg" alt="Alize Güngör working on the robot in the pits at a competition" loading="lazy"><figcaption class="hp-cap"><span class="hp-tag">X-SHARC · Competition pits</span><p>Working on the robot’s electronics in the pits, between matches.</p></figcaption></figure><div class="lz-txt"><div class="lz-card o"><h4>Calm under pressure</h4><p>At the FIRST Championship in Houston, a problem came up with the robot’s electronics while the team was still waiting in line to enter. I fixed it where we stood, in the middle of the street.</p></div><div class="lz-card p"><h4>Teaching others</h4><p>I train new members in CAD, robot electronics and fault-finding.</p></div></div></div>
+        <div class="lz-row"><figure class="hp pt" tabindex="0"><img src="img/frc-lead/pits-check.jpg" alt="Alize Güngör checking the robot in the pits" loading="lazy"><figcaption class="hp-cap"><span class="hp-tag">X-SHARC · Competition pits</span><p>Checking the robot before it goes back on the field.</p></figcaption></figure><div class="lz-txt"><div class="lz-card t"><h4>Advising, then mentoring</h4><p>After my captain year I became captain advisor, and this season I am a mentor of the team.</p></div></div></div>
       </div>
     </div>
 
@@ -973,7 +988,7 @@ body.on-project #project-view{display:block}
           <p>In FRC I design parts in CAD; at Doruk I saw what happens after the CAD is done. I followed mechanical engineers through every stage of their work, from the design office to the factory floor to quality control.</p>
           <p>On the production floor I also took part in assembly myself, putting together valves with their actuators.</p>
         </div>
-        <figure class="dk-pic"><img src="img/doruk-valve.jpg" alt="Alize Güngör assembling a valve with an orange actuator at a workbench at Doruk Endüstri" loading="lazy"><figcaption>🔩 Assembling a valve at Doruk</figcaption></figure>
+        <figure class="hp pt" tabindex="0"><img src="img/doruk-valve.jpg" alt="Alize Güngör assembling a valve with an orange actuator at Doruk Endüstri" loading="lazy"><figcaption class="hp-cap"><span class="hp-tag">Doruk Endüstri · Production floor</span><p>Assembling a valve with its actuator on the production floor.</p></figcaption></figure>
       </div>
       <div class="flow3">
         <div><b>1</b><h4>Design team</h4><p>How engineers design together as a team, dividing the work and building one product from many hands.</p></div>

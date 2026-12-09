@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alize Güngör</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/hub.css">
+<link rel="stylesheet" href="css/hub.css?v=3">
 <style>.hero{min-height:calc(100vh - 64px);display:flex;align-items:center}
 .home-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
-.home-pic{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.15);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+
 .home-pic img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:40% center}
 .home-grid .choices.two{grid-template-columns:1fr}
 @media(max-width:900px){.home-grid{grid-template-columns:1fr}.home-pic img{aspect-ratio:4/3}}
@@ -39,7 +39,7 @@
       </a>
     </div>
    </div>
-   <figure class="home-pic"><img src="img/home-robot.jpg" alt="Alize Güngör working on the electronics of an FRC robot"></figure>
+   <figure class="hp home-pic" tabindex="0"><img src="img/home-robot.jpg" alt="Alize Güngör working on the electronics of an FRC robot"><figcaption class="hp-cap"><span class="hp-tag">X-SHARC · FRC Team #6838</span><p>Working inside the robot’s electronics, behind the polycarbonate panel.</p></figcaption></figure>
   </div>
 </header>
 </body>
