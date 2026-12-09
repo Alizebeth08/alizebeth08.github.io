@@ -7,6 +7,7 @@
 <title>Alize Güngör</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/hub.css?v=4">
+<link rel="stylesheet" href="css/menu.css?v=2">
 <style>.hero{min-height:calc(100vh - 64px);display:flex;align-items:center}
 .home-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
 
@@ -21,8 +22,7 @@
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a href="index.html" class="logo">ALIZE<span>.</span>GÜNGÖR</a>
-<div class="crumbs"><a href="portfolio.html">Technical Portfolio</a><a href="leadership.html">Leadership</a></div></div></nav>
+<nav class="site-nav"><div class="wrap"><a href="index.html" class="logo">ALIZE<span>.</span>GÜNGÖR</a><button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></nav>
 <header class="hero home-hero">
   <div class="wrap home-grid">
    <div>
@@ -47,5 +47,6 @@
    <figure class="hp home-pic" tabindex="0"><img src="img/home-robot.jpg" alt="Alize Güngör working on the electronics of an FRC robot"><figcaption class="hp-cap"><span class="hp-tag">X-SHARC · FRC Team #6838</span><p>Working inside the robot’s electronics, behind the polycarbonate panel.</p></figcaption></figure>
   </div>
 </header>
+<script src="js/menu.js?v=1" defer></script>
 </body>
 </html>

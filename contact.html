@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Alize Güngör</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/portfolio.css?v=1">
+<link rel="stylesheet" href="css/menu.css?v=2">
+</head>
+<body>
+<nav class="site-nav"><div class="wrap"><a href="index.html" class="logo">ALIZE<span>.</span>GÜNGÖR</a><button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></nav>
+<div class="crumb-bar"><div class="wrap"><a href="portfolio.html">Technical Portfolio</a><i>›</i>Contact</div></div>
+<section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let’s talk engineering.</h2>
+      <p>For questions about any of these projects, reach me by email or LinkedIn.</p>
+      <p class="req-note" id="reqNote">The full texts of my IB investigations are available on request: email me and I will send them.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="mailto:alizegungor08@gmail.com">alizegungor08@gmail.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/alize-gungor08">LinkedIn</a>
+      </div>
+      <small>Istanbul, Türkiye</small>
+    </div>
+  </section>
+<div class="pager"><div class="wrap"><a class="prev" href="courses.html"><small>← Previous</small><b>University Courses</b></a><a class="next" href="portfolio.html"><small>Back to</small><b>Technical Portfolio</b></a></div></div>
+<footer>© 2026 Alize Güngör · <a href="index.html">Home</a> · <a href="portfolio.html">Technical Portfolio</a> · <a href="leadership.html">Leadership</a> · <a href="contact.html">Contact</a></footer>
+<script src="js/menu.js?v=1" defer></script>
+<script>
+(function(){var p=new URLSearchParams(location.search).get('paper');if(!p)return;
+var m=document.querySelector('#contact .btn-primary');m.href='mailto:alizegungor08@gmail.com?subject='+encodeURIComponent('Request: full text of '+p);
+var r=document.getElementById('reqNote');r.textContent='';r.append('To receive the full text of my ');var b=document.createElement('b');b.textContent=p;r.append(b,', email me using the button below; the subject line is already filled in.');})();
+</script>
+</body>
+</html>
