@@ -110,3 +110,11 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:14px}
 .lz-like span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
 .lz-like.y{border-left-color:#FFD166}.lz-like.o{border-left-color:#EF8354}.lz-like.p{border-left-color:#7B8CDE}
 @media(max-width:900px){.awards-row{grid-template-columns:1fr}}
+/* straight, professional photos */
+.zz-pic>img:first-child,.zz.rev .zz-pic>img:first-child{transform:none}
+.zz-pic:hover>img:first-child{transform:scale(1.01)}
+.zz-pic::before{transform:translate(12px,12px)}
+.zz-pic .inset,.zz.rev .zz-pic .inset{transform:none}
+.sticker,.zz.rev .sticker{transform:none}
+.aw-pic,.aw-pic.r{transform:none}
+.aw-pic:hover{transform:translateY(-3px)}
