@@ -421,6 +421,21 @@ body.on-project #project-view{display:block}
 .lead-grid h4{color:#fff;font-size:16px;margin-bottom:6px}
 .lead-grid p{color:#C9D3E0;font-size:14px}
 @media (max-width:900px){.lead-grid{grid-template-columns:1fr}.lead-box{padding:24px}}
+
+.lz{margin-top:30px}
+.lz-row{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;margin:34px 0}
+.lz-row.rev .lz-pic{order:2}
+.lz-pic{margin:0;background:#fff;padding:10px 10px 0;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.4);transform:rotate(-2.5deg);transition:transform .35s;max-width:420px;justify-self:center}
+.lz-row.rev .lz-pic{transform:rotate(2.5deg)}
+.lz-pic:hover{transform:rotate(0) scale(1.03)}
+.lz-pic img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+.lz-pic figcaption{color:var(--ink);font-family:"Space Grotesk";font-weight:600;font-size:14px;text-align:center;padding:10px 4px 12px}
+.lz-txt{display:grid;gap:14px}
+.lz-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-left:5px solid #3FA7A8;border-radius:12px;padding:18px 20px}
+.lz-card h4{color:#fff;font-size:18px;margin-bottom:6px}
+.lz-card p{color:#C9D3E0;font-size:15px}
+.lz-card.y{border-left-color:#FFD166}.lz-card.o{border-left-color:#EF8354}.lz-card.p{border-left-color:#7B8CDE}
+@media(max-width:900px){.lz-row{grid-template-columns:1fr;gap:22px}.lz-row.rev .lz-pic{order:0}}
 </style>
 </head>
 <body>
@@ -517,13 +532,11 @@ body.on-project #project-view{display:block}
         <span><b>2025–26</b>Captain advisor</span><i>→</i>
         <span class="now"><b>2026–</b>Mentor</span>
       </div>
-      <div class="lead-grid">
-        <div><h4>Leading a department</h4><p>As electronics captain I led the electronics department of a 40-member team in the season we competed at the FIRST Championship in Houston, USA.</p></div>
-        <div><h4>Owning the system</h4><p>I planned the robot’s swerve-drive electronics layout: eight Falcon 500 motors, four CANcoders, the RoboRIO, power distribution and battery.</p></div>
-        <div><h4>Calm under pressure</h4><p>At the FIRST Championship in Houston, a problem came up with the robot’s electronics while the team was still waiting in line to enter. I fixed it where we stood, in the middle of the street.</p></div>
-        <div><h4>Teaching others</h4><p>I train new members in CAD, robot electronics and fault-finding.</p></div>
-        <div><h4>Advising, then mentoring</h4><p>After my captain year I became captain advisor, and this season I am a mentor of the team.</p></div>
-        <div><h4>Beyond the team</h4><p>At USEV Maker Day (May 2024) I mentored primary school pupils in technology and robotics.</p></div>
+      <div class="lz">
+        <div class="lz-row"><figure class="lz-pic"><img src="img/frc-lead/wiring.jpg" alt="Alize Güngör: wiring the robot in the workshop" loading="lazy"><figcaption>🔧 Wiring the robot in the workshop</figcaption></figure><div class="lz-txt"><div class="lz-card y"><h4>Leading a department</h4><p>As electronics captain I led the electronics department of a 40-member team in the season we competed at the FIRST Championship in Houston, USA.</p></div><div class="lz-card t"><h4>Owning the system</h4><p>I planned the robot’s swerve-drive electronics layout: eight Falcon 500 motors, four CANcoders, the RoboRIO, power distribution and battery.</p></div></div></div>
+        <div class="lz-row rev"><figure class="lz-pic"><img src="img/frc-lead/pits.jpg" alt="Alize Güngör: in the pits at a competition" loading="lazy"><figcaption>🏁 In the pits at a competition</figcaption></figure><div class="lz-txt"><div class="lz-card o"><h4>Calm under pressure</h4><p>At the FIRST Championship in Houston, a problem came up with the robot’s electronics while the team was still waiting in line to enter. I fixed it where we stood, in the middle of the street.</p></div></div></div>
+        <div class="lz-row"><figure class="lz-pic"><img src="img/frc-lead/panel.jpg" alt="Alize Güngör: working inside the robot’s electronics" loading="lazy"><figcaption>⚡ Working inside the robot’s electronics</figcaption></figure><div class="lz-txt"><div class="lz-card p"><h4>Teaching others</h4><p>I train new members in CAD, robot electronics and fault-finding.</p></div><div class="lz-card y"><h4>Advising, then mentoring</h4><p>After my captain year I became captain advisor, and this season I am a mentor of the team.</p></div></div></div>
+        <div class="lz-row rev"><figure class="lz-pic"><img src="img/frc-lead/pits-check.jpg" alt="Alize Güngör: checking the robot in the pits" loading="lazy"><figcaption>🔍 Checking the robot in the pits</figcaption></figure><div class="lz-txt"><div class="lz-card t"><h4>Beyond the team</h4><p>At USEV Maker Day (May 2024) I mentored primary school pupils in technology and robotics.</p></div></div></div>
       </div>
     </div>
 
