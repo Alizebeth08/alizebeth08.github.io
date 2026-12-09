@@ -133,3 +133,4 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:14px}
 .hero-grid .hp{align-self:center}
 .zz.rev .hp{order:2}
 @media(max-width:900px){.zz.rev .hp{order:0}}
+.zz .hp.tallpic{max-width:440px;width:100%;justify-self:center}
