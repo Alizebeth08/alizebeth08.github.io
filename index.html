@@ -13,9 +13,10 @@
 
 .home-pic img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:40% center}
 .home-grid .choices.two{grid-template-columns:1fr}
-.hero.home-hero{background:#0F1E33 url(img/home-bg.jpg) center 26%/cover no-repeat}
+.hero.home-hero{background:#0F1E33 url(img/home-bg-left.jpg) left center/auto 100% no-repeat}
+@media(max-width:900px){.hero.home-hero{background-size:cover;background-position:center 18%}}
 .hero.home-hero::before{opacity:.3}
-.hero.home-hero::after{background:linear-gradient(90deg,rgba(15,30,51,.86) 0%,rgba(15,30,51,.62) 50%,rgba(15,30,51,.42) 100%)}
+.hero.home-hero::after{background:linear-gradient(90deg,rgba(15,30,51,.72) 0%,rgba(15,30,51,.6) 45%,rgba(15,30,51,.45) 100%)}
 .home-hero .choice{background:rgba(15,30,51,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .home-hero .choice:hover{background:rgba(42,127,128,.35)}
 @media(max-width:900px){.home-grid{grid-template-columns:1fr}.home-pic img{aspect-ratio:4/3}}
