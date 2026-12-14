@@ -117,3 +117,40 @@ html{scroll-behavior:smooth}
   .st-ready .st-card .st-vis,.st-ready .st-card .st-txt{opacity:1;transform:none;transition:none}
   .st-start span{animation:none}
 }
+
+/* light cards: faint engineering-paper grid so the background is not empty */
+.st-card:not(.dark){background-image:radial-gradient(ellipse at 88% 12%,rgba(63,167,168,.12),transparent 46%),linear-gradient(rgba(42,127,128,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(42,127,128,.055) 1px,transparent 1px);background-size:auto,36px 36px,36px 36px}
+
+/* dark cards: a topic photo behind the card, faded so the text stays readable */
+.st-card.dark{background:#0F1E33;overflow:hidden;border-top-color:rgba(255,255,255,.06)}
+.st-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6;z-index:0;pointer-events:none}
+.st-card.dark::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(15,30,51,.3) 0%,rgba(15,30,51,.5) 40%,rgba(15,30,51,.83) 60%,rgba(15,30,51,.9) 100%)}
+.st-card.dark>.wrap{position:relative;z-index:1}
+.st-card.dark>.st-next{z-index:1;background:rgba(15,30,51,.65);color:#C9D3E0;border-color:rgba(255,255,255,.22)}
+.st-card.dark>.st-next:hover{color:#fff;border-color:#9FD8D9}
+.st-card.dark .st-k{color:#A9BCC6}
+.st-card.dark .st-k b{color:#9FD8D9}
+.st-card.dark .st-txt h2 a{color:#fff}
+.st-card.dark .st-txt h2 a:hover{color:#9FD8D9}
+.st-card.dark .st-role{color:#9FD8D9}
+.st-card.dark .st-h{color:#fff}
+.st-card.dark .st-list li{color:#DCE5EE}
+.st-card.dark .st-list li::before{background:#3FA7A8}
+.st-card.dark .st-why{background:rgba(255,255,255,.08);border-left-color:#3FA7A8}
+.st-card.dark .st-why .st-h{color:#9FD8D9}
+.st-card.dark .st-why p{color:#F1F5F9}
+.st-card.dark .st-btn{background:var(--teal,#2A7F80)}
+.st-card.dark .st-btn:hover{background:#3FA7A8}
+.st-card.dark .st-chips span{background:rgba(255,209,102,.16);color:#FFD98A}
+.st-card.dark .st-vis{box-shadow:0 0 0 1px rgba(255,255,255,.12),0 22px 48px rgba(0,0,0,.4)}
+
+/* a real photo with a small CAD render in the corner */
+.st-vis .st-inset{position:absolute;right:14px;bottom:14px;width:38%;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#FAFBFC 0%,#E3E8EE 100%);box-shadow:0 12px 28px rgba(0,0,0,.35)}
+.st-vis .st-inset img{object-fit:contain}
+.st-vis .st-inset span{position:absolute;left:8px;top:8px;font:700 10.5px Inter,sans-serif;letter-spacing:.8px;text-transform:uppercase;color:#1F3A5F;background:rgba(255,255,255,.88);padding:3px 8px;border-radius:999px}
+.st-vis.cap-top figcaption{top:12px;bottom:auto;transform:translateY(-8px)}
+.st-vis.cap-top:hover figcaption,.st-vis.cap-top:focus figcaption{transform:none}
+@media (max-width:900px){
+  .st-card.dark::after{background:rgba(15,30,51,.84)}
+  .st-vis .st-inset{width:34%}
+}
