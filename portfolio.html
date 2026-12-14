@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/portfolio.css?v=1">
 <link rel="stylesheet" href="css/menu.css?v=2">
+<link rel="stylesheet" href="css/story.css?v=1">
 </head>
 <body>
 <nav class="site-nav"><div class="wrap"><a href="index.html" class="logo">ALIZE<span>.</span>GÜNGÖR</a><button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></nav>
@@ -20,9 +21,10 @@
       <h1>Alize Güngör</h1>
       <p class="lead">Aspiring mechanical engineer and IB Diploma candidate (Class of 2027). I design, build and test, from competition robot mechanisms to research in physics and chemistry.</p>
       <div class="btns">
-        <a href="#explore" class="btn btn-primary">See my work</a>
+        <a href="#c-robotics" class="btn btn-primary">Start ↓</a>
         <a href="contact.html" class="btn btn-ghost">Get in touch</a>
       </div>
+      <div class="st-meta"><span><b>8 projects</b> · about 30 seconds each · scroll down</span></div>
     </div>
     <div>
       <figure class="hero-photo" tabindex="0">
@@ -38,21 +40,112 @@
   </div>
 </header>
 
-<section id="explore">
-  <div class="wrap">
-    <div class="sec-head"><div class="eyebrow">Explore</div><h2>My work, page by page</h2></div>
-    <div class="pcards">
-<a class="pcard" href="robotics.html"><span class="pc-k">FRC Team #6838 X-SHARC · 2023 – present</span><h3>Robotics</h3><p>A gearbox, three generations of intakes, a climber and a swerve chassis as interactive 3D models, my maths IA on the robot arm, and my path from member to mentor.</p><span class="pc-go">Open →</span></a>
-<a class="pcard" href="ib-research.html"><span class="pc-k">IB Diploma Programme</span><h3>IB Research</h3><p>My Physics Extended Essay on motor coils, and investigations on graphite resistance and frying oils.</p><span class="pc-go">Open →</span></a>
-<a class="pcard" href="ucla.html"><span class="pc-k">UCLA · Summer 2026</span><h3>UCLA</h3><p>MAE 94 Computer-Aided Design &amp; Drafting: a six-degree-of-freedom robotic arm you can move in 3D.</p><span class="pc-go">Open →</span></a>
-<a class="pcard" href="asu.html"><span class="pc-k">Arizona State University · FSE 100 · 2026</span><h3>ASU</h3><p>A bottle holder for school bags and a short take-off aircraft for earthquake relief, from user needs to finished design.</p><span class="pc-go">Open →</span></a>
-<a class="pcard" href="lifeguardml.html"><span class="pc-k">Founder &amp; team lead · 2023 – present</span><h3>LifeguardML</h3><p>An AI decision-support system that helps rescue teams decide where to go first after an earthquake.</p><span class="pc-go">Open →</span></a>
-<a class="pcard" href="research.html"><span class="pc-k">Marmara University · 2026</span><h3>Research</h3><p>A scoping review on what everyday movements cost a human, and what they will cost a humanoid robot.</p><span class="pc-go">Open →</span></a>
-<a class="pcard" href="internships.html"><span class="pc-k">Gebze Technical University · Doruk Endüstri</span><h3>Internships</h3><p>A week inside a mechanical engineering faculty, and watching a design become a factory product.</p><span class="pc-go">Open →</span></a>
-<a class="pcard" href="courses.html"><span class="pc-k">Beyond the classroom</span><h3>University Courses</h3><p>University-level courses and programmes in mechanics, CAD, thermodynamics, machine design and more.</p><span class="pc-go">Open →</span></a>
+<div id="explore">
+<section class="st-card" id="c-robotics" data-title="Robotics">
+  <div class="wrap st-grid">
+    <figure class="st-vis render" tabindex="0"><img src="img/story/intake.jpg" alt="Off-season robot intake, 3D model in Onshape" loading="lazy"><figcaption>My multi-roller intake for our off-season robot, designed in Onshape.</figcaption></figure>
+    <div class="st-txt">
+      <div class="st-k"><b>01 / 08</b> · FRC Team #6838 X-SHARC · 2023 – present</div>
+      <h2><a href="robotics.html">Robotics: designing for a real robot</a></h2>
+      <h3 class="st-h">What I did</h3><ul class="st-list"><li>Designed a gearbox, three generations of intakes and a climber in Onshape, and taught myself Fusion 360 to model a swerve chassis.</li><li>As electronics captain, planned our swerve robot’s electronics layout and competed at the FIRST Championship in Houston.</li><li>For my IB Maths IA, worked out the shortest smooth motion for our robot’s arm.</li></ul>
+      <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>Robotics taught me to design for real limits. My climber stayed off the robot because of the weight limit and our game strategy, and my Maths IA started from an arm overshoot I saw on our practice field.</p></div><div class="st-chips"><span>🏆 Finalist Award 2024 &amp; 2025</span><span>🥇 Off-season winner 2024</span></div>
+      <a class="st-btn" href="robotics.html">See the 3D models →</a>
     </div>
   </div>
+  <a class="st-next" href="#c-ib">Next: IB Research ↓</a>
 </section>
+<section class="st-card alt" id="c-ib" data-title="IB Research">
+  <div class="wrap st-grid">
+    <div class="st-vis panel st-chart" role="img" aria-label="Extended Essay result: the coil’s magnetic field fell 18 percent as it heated, against 30 percent predicted"><h4>Physics EE · field inside the coil</h4><svg viewBox="0 0 400 290" aria-hidden="true" font-family="Inter,sans-serif"><line x1="50" x2="300" y1="30.0" y2="30.0" stroke="rgba(255,255,255,.12)"/><text x="44" y="34.0" text-anchor="end" fill="#9FB6BE" font-size="11">100%</text><line x1="50" x2="300" y1="92.9" y2="92.9" stroke="rgba(255,255,255,.12)"/><text x="44" y="96.9" text-anchor="end" fill="#9FB6BE" font-size="11">90%</text><line x1="50" x2="300" y1="155.7" y2="155.7" stroke="rgba(255,255,255,.12)"/><text x="44" y="159.7" text-anchor="end" fill="#9FB6BE" font-size="11">80%</text><line x1="50" x2="300" y1="218.6" y2="218.6" stroke="rgba(255,255,255,.12)"/><text x="44" y="222.6" text-anchor="end" fill="#9FB6BE" font-size="11">70%</text><line x1="50" x2="300" y1="250" y2="250" stroke="rgba(255,255,255,.35)"/><text x="60.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">30</text><text x="120.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">60</text><text x="180.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">90</text><text x="240.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">120</text><text x="300.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">150</text><text x="175" y="285" text-anchor="middle" fill="#BFD3D8" font-size="12">coil temperature (°C)</text><line x1="58.0" y1="30.0" x2="288.0" y2="218.6" stroke="#FFB37A" stroke-width="2.5" stroke-dasharray="7 6"/><line x1="58.0" y1="30.0" x2="288.0" y2="143.1" stroke="#9FD8D9" stroke-width="4.5" stroke-linecap="round"/><circle cx="58.0" cy="30.0" r="5" fill="#9FD8D9"/><circle cx="288.0" cy="143.1" r="5" fill="#9FD8D9"/><text x="298.0" y="145.1" fill="#9FD8D9" font-size="16" font-weight="700">−18%</text><text x="298.0" y="160.1" fill="#9FD8D9" font-size="11.5">measured</text><text x="298.0" y="220.6" fill="#FFB37A" font-size="16" font-weight="700">−30%</text><text x="298.0" y="235.6" fill="#FFB37A" font-size="11.5">predicted</text></svg><p class="st-note">Simplified from my results: as its own current heated the coil from 302 K to 417 K, the field fell from 1.209 to 0.991 mT.</p></div>
+    <div class="st-txt">
+      <div class="st-k"><b>02 / 08</b> · IB Diploma Programme · Physics &amp; Chemistry</div>
+      <h2><a href="ib-research.html">IB research: three questions from real life</a></h2>
+      <h3 class="st-h">What I did</h3><ul class="st-list"><li>Physics EE: measured how a coil’s magnetic field weakens as its own current heats it: −18% from 302 K to 417 K, over 2,269 readings.</li><li>Physics IA: linked how much graphite a pencil lead contains to its electrical resistance.</li><li>Chemistry IA: compared how five cooking oils break down during frying.</li></ul>
+      <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>Each question started from something I noticed: our robot’s motors getting hot between matches, and, because I love fried food, what frying does to oil.</p></div>
+      <a class="st-btn" href="ib-research.html">See the three investigations →</a>
+    </div>
+  </div>
+  <a class="st-next" href="#c-ucla">Next: UCLA ↓</a>
+</section>
+<section class="st-card" id="c-ucla" data-title="UCLA">
+  <div class="wrap st-grid">
+    <figure class="st-vis render" tabindex="0"><img src="img/story/arm.jpg" alt="Six-degree-of-freedom robotic arm, SolidWorks model" loading="lazy"><figcaption>Our team’s six-degree-of-freedom robotic arm, modelled in SolidWorks.</figcaption></figure>
+    <div class="st-txt">
+      <div class="st-k"><b>03 / 08</b> · UCLA · Summer 2026 · MAE 94</div>
+      <h2><a href="ucla.html">A six-axis robotic arm in SolidWorks</a></h2>
+      <h3 class="st-h">What I did</h3><ul class="st-list"><li>Completed UCLA’s 8-week, 4-unit course in computer-aided design and drafting with an A−.</li><li>Modelled parts and produced engineering drawings in SolidWorks.</li><li>Team project: a 6-DOF robotic arm driven by Dynamixel servos, with 3D-printed parts.</li></ul>
+      <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>It added SolidWorks and formal engineering drawings to the Onshape and Fusion 360 I had learned through robotics, this time at university level.</p></div>
+      <a class="st-btn" href="ucla.html">Move the arm in 3D →</a>
+    </div>
+  </div>
+  <a class="st-next" href="#c-asu">Next: ASU ↓</a>
+</section>
+<section class="st-card alt" id="c-asu" data-title="ASU">
+  <div class="wrap st-grid">
+    <figure class="st-vis" tabindex="0"><img src="img/asu/circuit.jpg" alt="Arduino safety circuit built in Tinkercad" loading="lazy"><figcaption>The Arduino safety circuit I built in Tinkercad for my relief aircraft: it watches wing-spar temperature and the cabin air.</figcaption></figure>
+    <div class="st-txt">
+      <div class="st-k"><b>04 / 08</b> · Arizona State University · FSE 100 · Grade A · 2026</div>
+      <h2><a href="asu.html">Designing for real users</a></h2>
+      <h3 class="st-h">What I did</h3><ul class="st-list"><li>Ran two projects through the whole engineering design loop, from user interviews to models and tests.</li><li>Designed a rail-lock bottle holder for school bags, printed in ABS for under $10.</li><li>Designed a short take-off aircraft that can land on damaged runways after an earthquake, carrying 2,000 kg.</li></ul>
+      <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>The lesson that stayed with me: the design loop is not a straight line. You go back whenever a test or a customer proves you wrong.</p></div>
+      <a class="st-btn" href="asu.html">See both projects →</a>
+    </div>
+  </div>
+  <a class="st-next" href="#c-lifeguardml">Next: LifeguardML ↓</a>
+</section>
+<section class="st-card" id="c-lifeguardml" data-title="LifeguardML">
+  <div class="wrap st-grid">
+    <div class="st-vis panel" role="img" aria-label="How LifeguardML works: reports and images go to on-device AI, which scores every building and sends the list to the rescue team"><h4>How LifeguardML works</h4><div class="st-flow"><div class="s"><b>📥 Reports &amp; images</b><small>Emergency reports, building data, camera images</small></div><div class="ar">↓</div><div class="s"><b>🧠 On-device AI</b><small>Raspberry Pi + Google Coral accelerator</small></div><div class="ar">↓</div><div class="s"><b>📊 Priority score</b><small>Urgency and people inside, for every building</small></div><div class="ar">↓</div><div class="s"><b>🚑 To the rescue team</b><small>Location, details and people count, in order</small></div></div></div>
+    <div class="st-txt">
+      <div class="st-k"><b>05 / 08</b> · LifeguardML · Founder &amp; team lead · 2023 – present</div>
+      <h2><a href="lifeguardml.html">LifeguardML: where should rescuers go first?</a></h2>
+      <h3 class="st-h">What I did</h3><ul class="st-list"><li>Turned an idea I had in middle school into a working system that gives every building a priority score after an earthquake.</li><li>Built it on cheap edge hardware: a Raspberry Pi, a Google Coral AI accelerator and a camera.</li><li>First version: Bronze League at InnoVators Pitch 2023 (top 15). Now entered in TEKNOFEST 2026.</li></ul>
+      <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>The first hours after an earthquake decide who survives, but rescue teams lose time sorting through duplicated or wrong reports. That is the problem I have wanted to solve since middle school.</p></div>
+      <a class="st-btn" href="lifeguardml.html">See how it works →</a>
+    </div>
+  </div>
+  <a class="st-next" href="#c-research">Next: Research ↓</a>
+</section>
+<section class="st-card alt" id="c-research" data-title="Research">
+  <div class="wrap st-grid">
+    <div class="st-vis panel" role="img" aria-label="Today’s humanoid robots use roughly 3 to 10 times more energy than a human for the same movement"><h4>Scoping review · key finding</h4><div class="st-big">3–10×</div><p class="st-big-sub">more energy than a human uses for the same movement, for today’s humanoid robots</p><div class="st-pchips"><span>26 sources</span><span>9 databases</span><span>PRISMA-ScR</span><span>2010–2026</span></div></div>
+    <div class="st-txt">
+      <div class="st-k"><b>06 / 08</b> · Marmara University · Research team · 2026</div>
+      <h2><a href="research.html">What a movement costs a human, and a robot</a></h2>
+      <h3 class="st-h">What I did</h3><ul class="st-list"><li>Carried out a scoping review on my own as the opening study for our team’s paper: 26 sources from 9 databases.</li><li>Compared humans and robots with dimensionless ratios, because calories burned do not convert into watts drawn.</li><li>Found that today’s humanoid robots use roughly 3–10× more energy than a human for the same movement.</li></ul>
+      <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>Sitting down, lifting and climbing stairs slowly wear the human body down, and humanoid robots will soon do these movements in our homes. I wanted to know what each movement costs them both.</p></div>
+      <a class="st-btn" href="research.html">See the findings →</a>
+    </div>
+  </div>
+  <a class="st-next" href="#c-internships">Next: Internships ↓</a>
+</section>
+<section class="st-card" id="c-internships" data-title="Internships">
+  <div class="wrap st-grid">
+    <figure class="st-vis" tabindex="0"><img src="img/doruk-valve.jpg" alt="Alize Güngör assembling a valve with its actuator at Doruk Endüstri" loading="lazy" style="object-position:50% 30%"><figcaption>Assembling a valve with its actuator on the production floor at Doruk Endüstri.</figcaption></figure>
+    <div class="st-txt">
+      <div class="st-k"><b>07 / 08</b> · Doruk Endüstri · 2025 · Gebze Technical University · 2026</div>
+      <h2><a href="internships.html">From CAD to the factory floor</a></h2>
+      <h3 class="st-h">What I did</h3><ul class="st-list"><li>Doruk Endüstri: followed mechanical engineers from the design office to the production floor and quality control, and assembled valves with their actuators.</li><li>Gebze Technical University: a week in the Faculty of Mechanical Engineering, with materials testing, simulation and visits to start-ups.</li></ul>
+      <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>In FRC I design parts in CAD. Here I saw what happens after the CAD is done: materials are tested, designs are simulated, and parts are built and checked.</p></div>
+      <a class="st-btn" href="internships.html">See both internships →</a>
+    </div>
+  </div>
+  <a class="st-next" href="#c-courses">Next: Courses ↓</a>
+</section>
+<section class="st-card alt" id="c-courses" data-title="Courses">
+  <div class="wrap st-grid">
+    <div class="st-vis panel" role="img" aria-label="Selected university course results"><h4>Selected results</h4><div class="st-rows"><div class="r"><span>Phase Transitions &amp; Renormalization Group<small>MEF University · Prof. Berker · 2026 · top performer</small></span><em>Outstanding</em></div><div class="r"><span>Augmented Mechanics<small>Kadir Has University · Prof. Berker · 2025</small></span><em>Success</em></div><div class="r"><span>Introduction to Thermodynamics<small>University of Michigan · 2025</small></span><em>98.26%</em></div><div class="r"><span>Machine Design Part 1<small>Georgia Tech · 2025</small></span><em>97.50%</em></div><div class="r"><span>AstroTech<small>University of Edinburgh · 2025</small></span><em>100%</em></div><div class="r"><span>MAE 94 · CAD &amp; Drafting<small>UCLA · 2026</small></span><em>A−</em></div><div class="r"><span>FSE 100 · Introduction to Engineering<small>Arizona State University · 2026</small></span><em>A</em></div></div></div>
+    <div class="st-txt">
+      <div class="st-k"><b>08 / 08</b> · University courses · beyond the classroom</div>
+      <h2><a href="courses.html">University courses, before university</a></h2>
+      <h3 class="st-h">What I did</h3><ul class="st-list"><li>Two intensive courses with Prof. A. Nihat Berker, MIT Emeritus Professor of Physics; top performer in Phase Transitions &amp; Renormalization Group.</li><li>Online courses from UCLA, ASU, Georgia Tech, Michigan and Edinburgh in CAD, design, machine design, thermodynamics and astronomy technology.</li><li>Summer schools in robotics, electronics and mechatronics, and the CERN International Masterclasses.</li></ul>
+      <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>I wanted to learn engineering at university level before university. Prof. Berker, whose course I finished as top performer, is writing one of my recommendation letters.</p></div>
+      <a class="st-btn" href="courses.html">See all courses →</a>
+    </div>
+  </div>
+  <a class="st-next" href="#skills">Next: Skills ↓</a>
+</section>
+</div>
 
 <section id="skills" class="alt">
     <div class="wrap">
@@ -67,8 +160,10 @@
       </div>
     </div>
   </section>
+<section class="st-bridge" id="next"><div class="wrap"><div class="st-k">Next</div><h2>Leadership</h2><p>Four places where I took responsibility for other people: a robotics team, a service club, a school community and a project I started myself.</p><a class="st-btn" href="leadership.html">Continue to Leadership →</a><a class="st-btn ghost" href="contact.html">Get in touch</a></div></section>
 <footer>© 2026 Alize Güngör · <a href="index.html">Home</a> · <a href="portfolio.html">Technical Portfolio</a> · <a href="leadership.html">Leadership</a> · <a href="contact.html">Contact</a></footer>
 <script src="js/menu.js?v=1" defer></script>
+<script src="js/story.js?v=1" defer></script>
 <script>(function(){var m={"frc": "robotics.html", "ib": "ib-research.html", "ucla": "ucla.html", "asu": "asu.html", "lifeguardml": "lifeguardml.html", "research": "research.html", "internships": "internships.html", "courses": "courses.html", "contact": "contact.html", "gearbox": "robotics.html#gearbox", "xsharc-leadership": "robotics.html#xsharc-leadership", "intakes": "robotics.html#intakes", "chassis": "robotics.html#chassis", "fusion-chassis": "robotics.html#fusion-chassis", "climber": "robotics.html#climber", "math-ia": "robotics.html#math-ia", "iaPlot": "robotics.html#iaPlot", "iaAlpha": "robotics.html#iaAlpha", "iaAlphaV": "robotics.html#iaAlphaV", "iaOut": "robotics.html#iaOut", "bottle": "asu.html#bottle", "aircraft": "asu.html#aircraft", "ar": "asu.html#ar", "lifeguardml-leadership": "lifeguardml.html#lifeguardml-leadership", "marmara": "research.html#marmara", "internships-page": "internships.html#internships-page", "gebze": "internships.html#gebze", "doruk": "internships.html#doruk", "reqNote": "contact.html#reqNote"};var h=decodeURIComponent(location.hash.slice(1));if(h&&m[h]&&!document.getElementById(h))location.replace(m[h]);})();</script>
 </body>
 </html>
