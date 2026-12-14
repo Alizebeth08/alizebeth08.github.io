@@ -134,3 +134,6 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:14px}
 .zz.rev .hp{order:2}
 @media(max-width:900px){.zz.rev .hp{order:0}}
 .zz .hp.tallpic{max-width:440px;width:100%;justify-self:center}
+.item .hp.item-pic{margin-top:14px;max-width:560px}
+.zz.solo{grid-template-columns:1fr;max-width:860px}
+.zz.solo .zz-txt{background:#fff;border:1px solid var(--line);border-left:5px solid #EF8354;border-radius:14px;padding:26px 30px}
