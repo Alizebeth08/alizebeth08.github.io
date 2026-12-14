@@ -137,3 +137,21 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:14px}
 .item .hp.item-pic{margin-top:14px;max-width:560px}
 .zz.solo{grid-template-columns:1fr;max-width:860px}
 .zz.solo .zz-txt{background:#fff;border:1px solid var(--line);border-left:5px solid #EF8354;border-radius:14px;padding:26px 30px}
+/* timeline grouped by Rotary year: jump chips, term pills, compact items */
+.term-jump{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 28px}
+.term-jump a{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:background .2s,border-color .2s}
+.term-jump a:hover{border-color:var(--teal);background:#EAF5F5}
+.term-jump a.pres{background:var(--ink);color:#fff;border-color:var(--ink)}
+.term-jump a.pres:hover{background:var(--teal);border-color:var(--teal)}
+.year{scroll-margin-top:84px}
+.year small{font-family:Inter,sans-serif;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;opacity:.85;margin-left:8px}
+.year.pres{background:linear-gradient(90deg,#0F1E33,#2A7F80)}
+.item.mini{padding:10px 16px 11px;margin-bottom:12px}
+.item.mini .ico{width:30px;height:30px;left:-45px;top:10px;font-size:14px}
+.item.mini .d{font-size:12px}
+.item.mini h3{font-size:16px;margin:2px 0 0}
+.item.mini p{font-size:14px;color:var(--muted);margin-top:3px}
+.item.club{border-left-color:#B7C0CC}
+.zz-txt a.more{display:inline-block;margin-top:12px;font-weight:600;color:var(--teal);text-decoration:none}
+.zz-txt a.more:hover{text-decoration:underline}
+.year,.pill{font-family:"Space Grotesk",Inter,sans-serif}
