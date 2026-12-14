@@ -5,6 +5,12 @@
   var io = 'IntersectionObserver' in window;
   if (io) document.documentElement.classList.add('st-ready');
 
+  // Opened with a link to one card: line it up again once web fonts have settled the layout.
+  var target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target && target.classList.contains('st-card') && document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function () { target.scrollIntoView({ behavior: 'instant', block: 'start' }); });
+  }
+
   if (io) {
     var reveal = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
