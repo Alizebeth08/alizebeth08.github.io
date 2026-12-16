@@ -6,6 +6,7 @@
       ['Robot mechanisms &amp; CAD', 'robotics.html'],
       ['X-SHARC leadership', 'robotics.html#xsharc-leadership']
     ] },
+    { t: 'Interact', h: 'interact.html' },
     { t: 'Research &amp; Internships', h: 'research-hub.html', k: [
       ['Marmara research', 'research.html'],
       ['IB Research', 'ib-research.html'],
@@ -17,7 +18,6 @@
       ['UCLA', 'ucla.html'],
       ['ASU', 'asu.html']
     ] },
-    { t: 'Interact', h: 'interact.html' },
     { t: 'Leadership', h: 'leadership.html', k: [
       ['Digital Citizenship Community', 'dc.html'],
       ['LifeguardML team', 'lifeguardml.html#lifeguardml-leadership']
