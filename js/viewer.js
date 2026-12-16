@@ -154,6 +154,7 @@ async function mount(host){
     const ctl=new OrbitControls(cam,renderer.domElement);
     ctl.enableDamping=true; ctl.autoRotate=true; ctl.autoRotateSpeed=1.2; ctl.minDistance=size*0.15; ctl.maxDistance=size*4;
     ctl.addEventListener('start',()=>{ctl.autoRotate=false});
+    if(host.hasAttribute('data-nozoom')) ctl.enableZoom=false;
 
     /* --- UI --- */
     let running=!full && movers.length>0, speed=full?0:0.6;
