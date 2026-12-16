@@ -8,10 +8,10 @@
     ] },
     { t: 'Interact', h: 'interact.html' },
     { t: 'Research &amp; Internships', h: 'research-hub.html', k: [
-      ['Marmara research', 'research.html'],
-      ['IB Research', 'ib-research.html'],
-      ['Internships', 'internships.html'],
-      ['LifeguardML', 'lifeguardml.html']
+      ['Marmara research', 'research-hub.html#d-research'],
+      ['IB Research', 'research-hub.html#d-ib'],
+      ['Internships', 'research-hub.html#d-internships'],
+      ['LifeguardML', 'research-hub.html#d-lifeguardml']
     ] },
     { t: 'University Courses', h: 'courses-hub.html', k: [
       ['All courses', 'courses.html'],
@@ -19,8 +19,9 @@
       ['ASU', 'asu.html']
     ] },
     { t: 'Leadership', h: 'leadership.html', k: [
-      ['Digital Citizenship Community', 'dc.html'],
-      ['LifeguardML team', 'lifeguardml.html#lifeguardml-leadership']
+      ['X-SHARC', 'leadership.html#xsharc-leadership'],
+      ['Digital Citizenship Community', 'leadership.html#dc-leadership'],
+      ['LifeguardML team', 'leadership.html#lifeguardml-leadership']
     ] },
     { t: 'Contact', h: 'contact.html' }
   ];

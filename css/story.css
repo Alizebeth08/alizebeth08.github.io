@@ -235,3 +235,6 @@ html:has(.st-classic){scroll-snap-type:none!important}
 .st-classic .st-card{min-height:0;scroll-snap-align:none;padding:64px 0 64px}
 .st-classic .st-next{display:none}
 .st-classic .st-vis.st-lead{max-height:none}
+.lead-page{padding:70px 0 30px}
+.lead-page .lead-box{margin:0 0 48px}
+.lb-more{display:inline-block;margin-top:22px;color:#9FD8D9;font-weight:600}

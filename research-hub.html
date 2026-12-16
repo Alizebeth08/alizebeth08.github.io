@@ -11,6 +11,31 @@
 <link rel="stylesheet" href="css/portfolio.css?v=1">
 <link rel="stylesheet" href="css/menu.css?v=2">
 <link rel="stylesheet" href="css/story.css?v=10">
+<style>
+.ibx{display:grid;gap:34px}
+.ibr{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;background:#fff;border:1px solid #E3E8EF;border-radius:20px;padding:34px;box-shadow:0 10px 30px rgba(15,30,51,.06)}
+.ibr.flip .ibv{order:2}
+.ibv{background:#F4F7FA;border-radius:16px;padding:18px}
+.ibv .icf{margin:0;border:0;background:none;padding:0}.ibv svg{width:100%;height:auto}
+.ibt .label{font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#2A7F80}
+.ibt h3{font-size:clamp(24px,2.6vw,32px);margin:6px 0 8px;line-height:1.15}
+.ibt .one{font-size:17px;color:#4A5A70;margin:0 0 18px}
+.ibs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.ibs div{background:#0F1E33;color:#fff;border-radius:12px;padding:12px 10px;text-align:center}
+.ibs b{display:block;font:700 19px "Space Grotesk",sans-serif;color:#9FD8D9;white-space:nowrap}
+.ibs span{font-size:11.5px;color:#C9D3E0;line-height:1.3;display:block;margin-top:3px}
+.ibt .res{background:#E9F4F3;border-left:4px solid #2A7F80;border-radius:10px;padding:14px 16px;font-size:14.5px;line-height:1.55;margin-bottom:12px}
+.ibt details{margin-bottom:12px;font-size:14.5px;line-height:1.6;color:#3A4A60}
+.ibt summary{cursor:pointer;font-weight:600;color:#1F3A5F;padding:6px 0}
+.ibt details p{margin:8px 0}
+.ib-chem{padding:18px 8px}
+.cv-h{font:700 18px "Space Grotesk",sans-serif;color:#0F1E33;margin-bottom:18px}
+.cv-row{display:grid;grid-template-columns:110px 1fr 70px;align-items:center;gap:10px;font-size:14px;font-weight:600;color:#1F3A5F}
+.cv-bar{height:16px;background:#DDE5EE;border-radius:8px;overflow:hidden}.cv-bar i{display:block;height:100%;background:#2A7F80;border-radius:8px}.cv-bar i.o{background:#D98B3A}
+.cv-row b{font-family:"Space Grotesk",sans-serif;text-align:right}
+.cv-sub{font-size:13px;color:#5A6A80;margin:6px 0 20px 120px}
+@media(max-width:900px){.ibr{grid-template-columns:1fr;padding:22px}.ibr.flip .ibv{order:0}.ibs{grid-template-columns:1fr 1fr}.cv-sub{margin-left:0}}
+</style>
 </head>
 <body>
 <nav class="site-nav"><div class="wrap"><a href="index.html" class="logo">ALIZE<span>.</span>GÜNGÖR</a><button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></nav>
@@ -20,56 +45,240 @@
     <div class="st-vis panel st-role" role="img" aria-label="My role: I carried out the opening study of our university research team’s paper on my own"><div class="lk">Marmara University · research team</div><p class="big">The opening study of our team’s paper: <em>done on my own.</em></p><div class="fn"><div class="fr"><b>38</b><i style="width:100%"></i><span>records found</span></div><div class="fr"><b>36</b><i style="width:95%"></i><span>after screening</span></div><div class="fr"><b>29</b><i style="width:76%"></i><span>full texts read</span></div><div class="fr"><b>26</b><i style="width:68%"></i><span>sources included</span></div></div><div class="st-pchips"><span>PRISMA-ScR</span><span>9 databases</span><span>Under review by the supervising professor</span></div></div>
     <div class="st-txt">
       <div class="st-k"><b>01 / 04</b> · Marmara University · Research team · 2026</div>
-      <h2><a href="research.html">What a movement costs a human, and a robot</a></h2>
+      <h2><a href="#d-research">What a movement costs a human, and a robot</a></h2>
       <h3 class="st-h">What I did</h3><ul class="st-list"><li>Carried out a scoping review on my own as the opening study for our team’s paper: 26 sources from 9 databases.</li><li>Compared humans and robots with dimensionless ratios, because calories burned do not convert into watts drawn.</li><li>Found that today’s humanoid robots use roughly 3–10× more energy than a human for the same movement.</li></ul>
       <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>Sitting down, lifting and climbing stairs slowly wear the human body down, and humanoid robots will soon do these movements in our homes. I wanted to know what each movement costs them both.</p></div>
-      <a class="st-btn" href="research.html">See the findings →</a>
+      <a class="st-btn" href="#d-research">See the findings ↓</a>
     </div>
   </div>
   <a class="st-next" href="#c-ib">Next: IB Research ↓</a>
 </section>
+<div class="hub-detail" id="d-research">
+<section id="research" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">University research &amp; industry</div>
+      <h2>Research experience</h2>
+    </div>
+    <div class="block" id="marmara">
+      <div class="kicker">Marmara University · Research team · 2026 · Scoping review</div>
+      <h3>What does a movement cost a human, and what will it cost a humanoid robot?</h3>
+      <p>Sitting down, lifting a box, reaching a high shelf, climbing stairs: these everyday movements slowly wear the human body down, and humanoid robots will soon do them in our homes. I carried out this scoping review on my own as the opening study for our team’s paper. It asks two questions: which movements cost the body most as it ages, and how much energy a robot will need to do the same.</p>
+
+      <div class="mr-top">
+        <div class="funnel" aria-label="PRISMA source selection">
+          <div style="--w:100%"><b>38</b> records found in 4 search rounds</div>
+          <div style="--w:90%"><b>36</b> after title &amp; abstract screening</div>
+          <div style="--w:78%"><b>29</b> full texts read <small>(7 not accessible)</small></div>
+          <div style="--w:68%" class="fin"><b>26</b> sources included</div>
+          <span class="note-sm">PRISMA-ScR · 9 databases · 2010–2026</span>
+        </div>
+        <div>
+          <div class="hvr">
+            <div><div class="hvr-h">Human</div><p>joint moment · metabolic cost (MET) · muscle activity (EMG)</p></div>
+            <div class="hvr-x">≠</div>
+            <div><div class="hvr-h">Humanoid robot</div><p>joint torque · electrical power (W) · specific resistance</p></div>
+          </div>
+          <p class="note-sm" style="margin-top:10px">The core problem: no formula converts calories burned into watts drawn. So I compared the two with <b>dimensionless ratios</b>, not raw numbers. I also excluded robot vacuums, which get the job done without moving like a human.</p>
+        </div>
+      </div>
+
+      <div class="kicker" style="margin:26px 0 10px">What I found</div>
+      <div class="finds">
+        <div class="find"><div class="fq">Q1 · The body</div><h4>The load is real and lifelong</h4><p>Hip and knee carry sit-to-stand. Lifting higher raises muscle effort from 28% to 42% of maximum. With knee osteoarthritis the load spreads unevenly, yet older adults keep doing these movements every day.</p></div>
+        <div class="find"><div class="fq">Q2 · Energy</div><h4>Robots spend 5–10× more energy walking</h4>
+          <div class="srbars"><i style="--w:10%"><span>Human</span><em>0.2</em></i><i style="--w:50%"><span>DURUS</span><em>1</em></i><i style="--w:100%"><span>ASIMO</span><em>2</em></i></div>
+          <p class="note-sm" style="margin:6px 0 0">Specific resistance (lower is better). A motor alone is ~80% efficient against 25–40% for muscle, but a gearbox drops it to ~40%.</p></div>
+        <div class="find"><div class="fq">Q3 · Design</div><h4>Where robot makers should focus</h4><p>Prioritise <b>knee and hip</b> actuators without neglecting the ankle, which keeps the robot balanced. Win efficiency in the <b>transmission</b>, not the motor. Robots gain most in <b>overhead tasks</b>, where human shoulder torque halves.</p></div>
+        <div class="find"><div class="fq">Q4 · Climate</div><h4>Humans slow down; robots stop</h4><p>At 30 °C a worker loses 16% of capacity over a shift, and cold fingers lose dexterity. A load-carrying robot motor hits its thermal limit in about 5 minutes and halts. With thermal management it finished a 13-minute route.</p></div>
+      </div>
+      <p style="margin-top:18px"><b>Conclusion:</b> today’s humanoids use roughly 3–10× more energy than a human for the same movement. The next step the field needs is to measure humans and robots with <b>the same protocol, at different temperatures</b>.</p>
+      <p class="note-sm">Draft under review by the supervising professor.</p>
+    </div>
+  </div>
+</section>
+</div>
 <section class="st-card alt" id="c-ib" data-title="IB Research">
   <div class="wrap st-grid">
     <div class="st-vis panel st-chart" role="img" aria-label="Extended Essay result: the coil’s magnetic field fell 18 percent as it heated, against 30 percent predicted"><h4>Physics EE · field inside the coil</h4><svg viewBox="0 0 400 290" aria-hidden="true" font-family="Inter,sans-serif"><line x1="50" x2="300" y1="30.0" y2="30.0" stroke="rgba(255,255,255,.12)"/><text x="44" y="34.0" text-anchor="end" fill="#9FB6BE" font-size="11">100%</text><line x1="50" x2="300" y1="92.9" y2="92.9" stroke="rgba(255,255,255,.12)"/><text x="44" y="96.9" text-anchor="end" fill="#9FB6BE" font-size="11">90%</text><line x1="50" x2="300" y1="155.7" y2="155.7" stroke="rgba(255,255,255,.12)"/><text x="44" y="159.7" text-anchor="end" fill="#9FB6BE" font-size="11">80%</text><line x1="50" x2="300" y1="218.6" y2="218.6" stroke="rgba(255,255,255,.12)"/><text x="44" y="222.6" text-anchor="end" fill="#9FB6BE" font-size="11">70%</text><line x1="50" x2="300" y1="250" y2="250" stroke="rgba(255,255,255,.35)"/><text x="60.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">30</text><text x="120.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">60</text><text x="180.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">90</text><text x="240.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">120</text><text x="300.0" y="266" text-anchor="middle" fill="#9FB6BE" font-size="11">150</text><text x="175" y="285" text-anchor="middle" fill="#BFD3D8" font-size="12">coil temperature (°C)</text><line x1="58.0" y1="30.0" x2="288.0" y2="218.6" stroke="#FFB37A" stroke-width="2.5" stroke-dasharray="7 6"/><line x1="58.0" y1="30.0" x2="288.0" y2="143.1" stroke="#9FD8D9" stroke-width="4.5" stroke-linecap="round"/><circle cx="58.0" cy="30.0" r="5" fill="#9FD8D9"/><circle cx="288.0" cy="143.1" r="5" fill="#9FD8D9"/><text x="298.0" y="145.1" fill="#9FD8D9" font-size="16" font-weight="700">−18%</text><text x="298.0" y="160.1" fill="#9FD8D9" font-size="11.5">measured</text><text x="298.0" y="220.6" fill="#FFB37A" font-size="16" font-weight="700">−30%</text><text x="298.0" y="235.6" fill="#FFB37A" font-size="11.5">predicted</text></svg><p class="st-note">Simplified from my results: as its own current heated the coil from 302 K to 417 K, the field fell from 1.209 to 0.991 mT.</p></div>
     <div class="st-txt">
       <div class="st-k"><b>02 / 04</b> · IB Diploma Programme · Physics &amp; Chemistry</div>
-      <h2><a href="ib-research.html">IB research: three questions from real life</a></h2>
+      <h2><a href="#d-ib">IB research: three questions from real life</a></h2>
       <h3 class="st-h">What I did</h3><ul class="st-list"><li>Physics EE: measured how a coil’s magnetic field weakens as its own current heats it: −18% from 302 K to 417 K, over 2,269 readings.</li><li>Physics IA: linked how much graphite a pencil lead contains to its electrical resistance.</li><li>Chemistry IA: compared how five cooking oils break down during frying.</li></ul>
       <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>Each question started from something I noticed: our robot’s motors getting hot between matches, and, because I love fried food, what frying does to oil.</p></div>
-      <a class="st-btn" href="ib-research.html">See the three investigations →</a>
+      <a class="st-btn" href="#d-ib">See the three investigations ↓</a>
     </div>
   </div>
   <a class="st-next" href="#c-internships">Next: Internships ↓</a>
 </section>
+<div class="hub-detail" id="d-ib">
+<section id="ib" class="alt" style="padding-top:60px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">IB Diploma Programme</div>
+      <h2>Research &amp; investigations</h2>
+      <p>Three investigations from my IB studies, each designed and carried out in the school lab.</p>
+    </div>
+    <div class="ibx">
+      <article class="ibr">
+        <div class="ibv"><figure class="icf"><svg class="ich" viewBox="0 0 320 200" role="img"><line x1="42" x2="310" y1="145.5" y2="145.5" class="gr"/><text x="37" y="148.5" class="tk" text-anchor="end">70</text><line x1="42" x2="310" y1="104.4" y2="104.4" class="gr"/><text x="37" y="107.4" class="tk" text-anchor="end">80</text><line x1="42" x2="310" y1="63.3" y2="63.3" class="gr"/><text x="37" y="66.3" class="tk" text-anchor="end">90</text><line x1="42" x2="310" y1="22.2" y2="22.2" class="gr"/><text x="37" y="25.2" class="tk" text-anchor="end">100</text><text x="62.6" y="179" class="tk" text-anchor="middle">30</text><text x="124.5" y="179" class="tk" text-anchor="middle">60</text><text x="186.3" y="179" class="tk" text-anchor="middle">90</text><text x="248.2" y="179" class="tk" text-anchor="middle">120</text><text x="310.0" y="179" class="tk" text-anchor="middle">150</text><line x1="42" x2="310" y1="166" y2="166" class="ax"/><polyline class="mdl" points="60.6,22.2 103.8,52.6 145.1,77.7 186.3,99.4 227.5,118.8 268.8,136.0 297.6,147.1"/><circle cx="60.6" cy="22.2" r="3.2" class="d0"/><circle cx="103.8" cy="52.6" r="3.2" class="d0"/><circle cx="145.1" cy="77.7" r="3.2" class="d0"/><circle cx="186.3" cy="99.4" r="3.2" class="d0"/><circle cx="227.5" cy="118.8" r="3.2" class="d0"/><circle cx="268.8" cy="136.0" r="3.2" class="d0"/><circle cx="297.6" cy="147.1" r="3.2" class="d0"/><polyline class="msr" points="60.6,22.2 103.8,36.6 145.1,40.7 186.3,53.4 227.5,66.2 268.8,82.2 297.6,96.2"/><circle cx="60.6" cy="22.2" r="3.2" class="d1"/><circle cx="103.8" cy="36.6" r="3.2" class="d1"/><circle cx="145.1" cy="40.7" r="3.2" class="d1"/><circle cx="186.3" cy="53.4" r="3.2" class="d1"/><circle cx="227.5" cy="66.2" r="3.2" class="d1"/><circle cx="268.8" cy="82.2" r="3.2" class="d1"/><circle cx="297.6" cy="96.2" r="3.2" class="d1"/><text x="176.0" y="196" class="al" text-anchor="middle">coil temperature (°C)</text><text x="11" y="90.0" class="al" text-anchor="middle" transform="rotate(-90 11 90.0)">B (% of start)</text></svg><figcaption><span class="k1"></span>measured &nbsp; <span class="k0"></span>model (Equation 6)</figcaption></figure></div>
+        <div class="ibt">
+          <div class="label">IB Extended Essay · Physics</div>
+          <h3>Does a hot motor coil make a weaker magnetic field?</h3>
+          <p class="one">Do hot motor coils really get weaker? I measured it.</p>
+          <div class="ibs"><div><b>560</b><span>turns of copper</span></div><div><b>302 → 417 K</b><span>coil temperature</span></div><div><b>2,269</b><span>readings from video</span></div><div><b>−18%</b><span>magnetic field</span></div></div>
+          <div class="res"><b>Result:</b> the field fell by 18% (1.209 → 0.991 mT), in the direction the model predicts but by less. I traced the gap to sensor position, surface-only temperature readings and an unmeasured R₀, and the result supports cooling our motors between matches.</div>
+          <details><summary>How I did it</summary><p>As electronics captain I noticed our Kraken X60 motors getting hot between matches. Since a motor’s torque depends on the magnetic field of its copper coils, I used an air-core solenoid (560 turns) as a stand-in for a motor coil and measured the field inside it with a Hall-effect sensor while its own current heated it from 302 K to 417 K.</p><p>My model: heating raises copper’s resistance, which lowers the current at a fixed voltage, which weakens the field, predicting a 30% drop. I recorded 2,269 readings from video and normalised every one to 12.0 V.</p></details>
+          <a class="req" href="contact.html?paper=IB%20Physics%20Extended%20Essay" data-paper="IB Physics Extended Essay">Request the full paper →</a>
+        </div>
+      </article>
+      <article class="ibr flip">
+        <div class="ibv"><figure class="icf"><svg class="ich" viewBox="0 0 320 200" role="img"><line x1="42" x2="310" y1="137.9" y2="137.9" class="gr"/><text x="37" y="140.9" class="tk" text-anchor="end">0.3</text><line x1="42" x2="310" y1="81.6" y2="81.6" class="gr"/><text x="37" y="84.6" class="tk" text-anchor="end">0.4</text><line x1="42" x2="310" y1="25.3" y2="25.3" class="gr"/><text x="37" y="28.3" class="tk" text-anchor="end">0.5</text><text x="68.8" y="179" class="tk" text-anchor="middle">60</text><text x="135.8" y="179" class="tk" text-anchor="middle">65</text><text x="202.8" y="179" class="tk" text-anchor="middle">70</text><text x="269.8" y="179" class="tk" text-anchor="middle">75</text><line x1="42" x2="310" y1="166" y2="166" class="ax"/><line x1="42.0" y1="128.3" x2="310.0" y2="55.1" class="fit"/><line x1="68.8" x2="68.8" y1="149.1" y2="81.6" class="eb"/><circle cx="68.8" cy="115.3" r="3.2" class="dp"/><line x1="109.0" x2="109.0" y1="132.2" y2="98.4" class="eb"/><circle cx="109.0" cy="115.3" r="3.2" class="dp"/><line x1="216.2" x2="216.2" y1="109.7" y2="75.9" class="eb"/><circle cx="216.2" cy="92.8" r="3.2" class="dp"/><line x1="256.4" x2="256.4" y1="98.4" y2="53.4" class="eb"/><circle cx="256.4" cy="75.9" r="3.2" class="dp"/><line x1="283.2" x2="283.2" y1="70.3" y2="36.5" class="eb"/><circle cx="283.2" cy="53.4" r="3.2" class="dp"/><text x="176.0" y="196" class="al" text-anchor="middle">graphite (%)</text><text x="11" y="90.0" class="al" text-anchor="middle" transform="rotate(-90 11 90.0)">current (A)</text></svg><figcaption>● grade means ±ΔI &nbsp; <span class="kf"></span>linear fit</figcaption></figure></div>
+        <div class="ibt">
+          <div class="label">IB Physics HL · Internal Assessment</div>
+          <h3>Graphite grade and electrical resistance</h3>
+          <p class="one">How does the graphite in a pencil lead change its resistance?</p>
+          <div class="ibs"><div><b>5</b><span>grades, 2H to 3B</span></div><div><b>60–76%</b><span>graphite</span></div><div><b>12%</b><span>Bruggeman error</span></div><div><b>36%</b><span>linear model error</span></div></div>
+          <div class="res"><b>Result:</b> the current rose from 0.34 to 0.45 A as graphite increased, so resistance fell. Linear, quadratic and exponential fits had similar R² (0.59–0.65), so by Occam’s razor I kept the linear trend. The Bruggeman model came within 12% of the pure-carbon prediction, against 36% for the linear model, a result I note depends on the 6 Ω series resistor.</div>
+          <details><summary>How I did it</summary><p>Pencil leads are a mix of conductive graphite and insulating clay. I measured the current through a 30 mm section of five grades, 2H to 3B (60–76% graphite), in a 4.0 V series circuit, with three trials of three readings each.</p><p>To connect resistance to composition I tested two models: a linear one (R ∝ 1/f) and the Bruggeman effective-medium model (R ∝ 1/f<sup>1.5</sup>), and compared both with the value predicted from the resistivity of pure carbon.</p></details>
+          <a class="req" href="contact.html?paper=IB%20Physics%20HL%20Internal%20Assessment" data-paper="IB Physics HL Internal Assessment">Request the full paper →</a>
+        </div>
+      </article>
+      <article class="ibr">
+        <div class="ibv"><div class="ib-chem" role="img" aria-label="UV absorbance followed unsaturation (R squared 0.93) while acid value did not (R squared 0.19)"><div class="cv-h">Two tests, two different answers</div><div class="cv-row"><span>UV absorbance</span><div class="cv-bar"><i style="width:93%"></i></div><b>R² 0.93</b></div><div class="cv-sub">Sunflower degraded most (+3.60), coconut least (+0.07): followed unsaturation</div><div class="cv-row"><span>Acid value</span><div class="cv-bar"><i class="o" style="width:19%"></i></div><b>R² 0.19</b></div><div class="cv-sub">Ranked coconut <i>highest</i>: hydrolysis, not oxidation</div></div></div>
+        <div class="ibt">
+          <div class="label">IB Chemistry · Internal Assessment</div>
+          <h3>Which cooking oil survives frying best?</h3>
+          <p class="one">Which cooking oil breaks down most at 180 °C, and do two tests agree?</p>
+          <div class="ibs"><div><b>5</b><span>oils, 5 samples each</span></div><div><b>180 °C</b><span>for 30 minutes</span></div><div><b>R² = 0.93</b><span>UV vs unsaturation</span></div><div><b>p ≤ 0.002</b><span>every increase</span></div></div>
+          <div class="res"><b>Result:</b> the two methods disagreed, and that became the finding. UV followed unsaturation (sunflower ΔK₂₃₂ +3.60 vs coconut +0.07; R² = 0.93 against PUFA content). Acid value ranked coconut <i>highest</i> (R² = 0.19), pointing to hydrolysis rather than chain oxidation. Every increase was significant (Welch’s t-test, p ≤ 0.002). Coconut’s variance was 54× olive’s, so I used Kruskal–Wallis instead of ANOVA. My uncertainty analysis showed the tiny titres were the weak point, so I proposed 0.01 M NaOH to fix it.</div>
+          <details><summary>How I did it</summary><p>I love fried food but know frying degrades oil, so I heated five oils (sunflower, corn, olive, hazelnut and coconut) at 180 °C for 30 minutes, five separate samples each. I tracked them with two chemically different indicators: <b>acid value</b> by titration with NaOH standardised against KHP, and <b>UV absorbance</b> at 232 and 270 nm, which detects conjugated oxidation products.</p><p>My prediction came from the mechanism: hydrogen leaves most easily at bis-allylic carbons between two double bonds. So sunflower, the most unsaturated oil, should degrade most and saturated coconut least.</p></details>
+          <a class="req" href="contact.html?paper=IB%20Chemistry%20Internal%20Assessment" data-paper="IB Chemistry Internal Assessment">Request the full paper →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</div>
 <section class="st-card" id="c-internships" data-title="Internships">
   <div class="wrap st-grid">
     <figure class="st-vis" tabindex="0"><img src="img/doruk-valve.jpg" alt="Alize Güngör assembling a valve with its actuator at Doruk Endüstri" loading="lazy" style="object-position:50% 30%"><figcaption>Assembling a valve with its actuator on the production floor at Doruk Endüstri.</figcaption></figure>
     <div class="st-txt">
       <div class="st-k"><b>03 / 04</b> · Doruk Endüstri · 2025 · Gebze Technical University · 2026</div>
-      <h2><a href="internships.html">From CAD to the factory floor</a></h2>
+      <h2><a href="#d-internships">From CAD to the factory floor</a></h2>
       <h3 class="st-h">What I did</h3><ul class="st-list"><li>Doruk Endüstri: followed mechanical engineers from the design office to the production floor and quality control, and assembled valves with their actuators.</li><li>Gebze Technical University: a week in the Faculty of Mechanical Engineering, with materials testing, simulation and visits to start-ups.</li></ul>
       <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>In FRC I design parts in CAD. Here I saw what happens after the CAD is done: materials are tested, designs are simulated, and parts are built and checked.</p></div>
-      <a class="st-btn" href="internships.html">See both internships →</a>
+      <a class="st-btn" href="#d-internships">See both internships ↓</a>
     </div>
   </div>
   <a class="st-next" href="#c-lifeguardml">Next: LifeguardML ↓</a>
 </section>
+<div class="hub-detail" id="d-internships">
+<section id="internships-page" class="alt">
+  <div class="wrap">
+    <div class="sec-head" id="internships"><div class="eyebrow">Hands-on experience</div><h2>Internships</h2></div>
+    <div class="block" id="gebze">
+      <div class="kicker">Gebze Technical University · “Bilimle Tanış” research internship · Mechanical Engineering · 2026</div>
+      <h3>A week inside a mechanical engineering faculty</h3>
+      <p>I spent a week in GTU’s Faculty of Mechanical Engineering, seeing the tools engineers use to test, simulate and build, and meeting the people who turn them into products.</p>
+      <div class="flow3 g3">
+        <div><b>1</b><h4>Materials testing lab</h4><p>I examined the lab’s machines, such as hardness testers and accelerated-ageing equipment, and learned what each one measures, how it works and when an engineer would use it.</p></div>
+        <div><b>2</b><h4>Simulation</h4><p>Using simulation software on a design, we set up the aerodynamics of a car and modelled water flowing through a pipe. This showed me how a drawing is tested in simulation before it reaches real life.</p></div>
+        <div><b>3</b><h4>Companies &amp; start-ups</h4><p>I visited companies and start-ups building technology in different sectors, talked with their founders and saw on site how Turkish tech firms take a project from idea to product, and at what scale.</p></div>
+      </div>
+      <p style="margin-top:16px"><b>What it gave me:</b> I saw the step between CAD and reality. Before anything is built, engineers <b>test materials</b> and <b>simulate designs</b>. I also got a clear picture of the many fields a mechanical engineer can work in, from research labs to start-ups.</p>
+    </div>
+    <div class="block" id="doruk">
+      <div class="kicker">Doruk Endüstri · Kocaeli · Engineering internship · Jun 2025</div>
+      <div class="dk-top">
+        <div>
+          <h3>Watching a design become a factory</h3>
+          <p>In FRC I design parts in CAD; at Doruk I saw what happens after the CAD is done. I followed mechanical engineers through every stage of their work, from the design office to the factory floor to quality control.</p>
+          <p>On the production floor I also took part in assembly myself, putting together valves with their actuators.</p>
+        </div>
+        <figure class="hp pt" tabindex="0"><img src="img/doruk-valve.jpg" alt="Alize Güngör assembling a valve with an orange actuator at Doruk Endüstri" loading="lazy"><figcaption class="hp-cap"><span class="hp-tag">Doruk Endüstri · Production floor</span><p>Assembling a valve with its actuator on the production floor.</p></figcaption></figure>
+      </div>
+      <div class="flow3">
+        <div><b>1</b><h4>Design team</h4><p>How engineers design together as a team, dividing the work and building one product from many hands.</p></div>
+        <div class="arr">→</div>
+        <div><b>2</b><h4>Production floor</h4><p>What actually happens inside the factory: how the work is ordered, how parts move and how the whole system runs.</p></div>
+        <div class="arr">→</div>
+        <div><b>3</b><h4>Quality control</h4><p>How the quality team checks that what was built matches what was designed.</p></div>
+      </div>
+      <p style="margin-top:16px"><b>What it gave me:</b> I saw a design taken <b>from zero to a working production system</b>. A drawing is only the start, and an engineer has to think about how it will be made and checked. It also showed me, up close, how many different kinds of work a mechanical engineer does.</p>
+    </div>
+  </div>
+  
+</section>
+</div>
 <section class="st-card alt" id="c-lifeguardml" data-title="LifeguardML">
   <div class="wrap st-grid">
     <div class="st-vis panel st-lead" role="img" aria-label="LifeguardML leadership: from an idea to a team"><div class="lk">Leadership</div><h4>From an idea to a team</h4><ol class="lp"><li><b>Middle school</b><span>The idea</span></li><li><b>9th grade</b><span>Started with a friend</span></li><li><b>2023</b><span>Bronze League, InnoVators Pitch</span></li><li><b>New team</b><span>Formed and led 3 people</span></li><li class="now"><b>2026</b><span>TEKNOFEST entry</span></li></ol><div class="lg"><div><h5>Taking the initiative</h5><p>Nobody assigned this project. I turned an idea I had in middle school into a working system and pitched it to judges.</p></div><div><h5>Rebuilding the team</h5><p>When my teammate graduated, I did not let the project stop: I formed a new three-person team to take it further.</p></div><div><h5>Dividing the work</h5><p>I lead planning and coordination, build the AI together with Çınar, and Ömer handles applications and outreach.</p></div></div></div>
     <div class="st-txt">
       <div class="st-k"><b>04 / 04</b> · LifeguardML · Founder &amp; team lead · 2023 – present</div>
-      <h2><a href="lifeguardml.html">LifeguardML: where should rescuers go first?</a></h2>
+      <h2><a href="#d-lifeguardml">LifeguardML: where should rescuers go first?</a></h2>
       <h3 class="st-h">What I did</h3><ul class="st-list"><li>Turned an idea I had in middle school into a working system that gives every building a priority score after an earthquake.</li><li>Built it on cheap edge hardware: a Raspberry Pi, a Google Coral AI accelerator and a camera.</li><li>First version: Bronze League at InnoVators Pitch 2023 (top 15). Now entered in TEKNOFEST 2026.</li></ul>
       <div class="st-why"><h3 class="st-h">Why it matters to me</h3><p>The first hours after an earthquake decide who survives, but rescue teams lose time sorting through duplicated or wrong reports. That is the problem I have wanted to solve since middle school.</p></div>
-      <a class="st-btn" href="lifeguardml.html">See how it works →</a>
+      <a class="st-btn" href="#d-lifeguardml">See how it works ↓</a>
     </div>
   </div>
   <a class="st-next" href="#next">Next ↓</a>
-</section></div>
+</section>
+<div class="hub-detail" id="d-lifeguardml">
+<section id="lifeguardml">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Founder &amp; team lead · 2023 – present</div>
+      <h2>LifeguardML</h2>
+      <p>An AI guide that helps search-and-rescue teams decide <b>where to go first</b> after an earthquake.</p>
+    </div>
+
+    <div class="lg-flow" aria-label="How LifeguardML works">
+      <div><span>Input</span><h4>Reports &amp; images</h4><p>Incoming emergency reports, building data and camera images from the field</p></div>
+      <i>→</i>
+      <div><span>On-device AI</span><h4>Raspberry Pi + Google Coral</h4><p>Data analysis and image processing on low-cost edge hardware with a camera</p></div>
+      <i>→</i>
+      <div><span>Decision</span><h4>Priority score</h4><p>Ranks each building by urgency and estimates how many people are inside</p></div>
+      <i>→</i>
+      <div class="out"><span>Output</span><h4>To the rescue team</h4><p>Building location, technical details and people count, in order of priority</p></div>
+    </div>
+
+    <div class="block">
+      <div class="steps">
+        <div><h4>The problem</h4><p>The first hours after an earthquake decide who survives. But teams are flooded with reports, many duplicated or wrong, and without reliable data they cannot prioritise correctly. Time is lost, and so are lives.</p></div>
+        <div><h4>How it works</h4><p>LifeguardML analyses incoming reports and gives every area and building a <b>priority score</b>. It then sends teams the building’s location, technical details and estimated number of people. Existing tools usually do only one of data analysis, image processing or communication; ours <b>combines all three</b>.</p></div>
+        <div><h4>Why this hardware</h4><p>Current methods, such as combining population records with phone-signal data or flying drones with thermal cameras, are expensive and slow. We built ours on a <b>Raspberry Pi with a Google Coral</b> AI accelerator and a camera: cheap, accessible parts that can run centrally or in the field.</p></div>
+        <div><h4>How it started</h4><p>The idea came to me in middle school, before I knew enough to build it. In 9th grade I started it with a friend, and our first, pre-AI version won a <b>Bronze League</b> place at the <b>InnoVators Pitch</b> competition (top 15).</p></div>
+        <div><h4>How it developed</h4><p>When my teammate graduated, I formed a new three-person team. I lead planning and coordination; Çınar and I added the AI; Ömer handles applications and outreach. We researched how the model should work, built the core algorithm, then integrated the camera and processor, improving the system step by step.</p></div>
+        <div><h4>Today</h4><p>Entered in TEKNOFEST 2026’s <b>Technologies for the Benefit of Humanity</b> competition. Next we want to train it on more data and adapt it to other kinds of disaster.</p></div>
+      </div>
+      <p style="margin-top:18px"><a class="btn-sm" href="https://youtu.be/bsu674EUA4Q" target="_blank" rel="noopener">▶ Watch the project video</a></p>
+    </div>
+
+    <div class="lead-box" id="lifeguardml-leadership" style="margin-top:40px;margin-bottom:0">
+      <div class="kicker">Leadership</div>
+      <h3>From an idea to a team</h3>
+      <p>LifeguardML is the one project I started myself, and keeping it alive meant building and leading a team around it.</p>
+      <div class="lead-path">
+        <span><b>Middle school</b>The idea</span><i>→</i>
+        <span><b>9th grade</b>Started with a friend</span><i>→</i>
+        <span><b>2023</b>Bronze League, InnoVators Pitch</span><i>→</i>
+        <span><b>New team</b>Formed and led 3 people</span><i>→</i>
+        <span class="now"><b>2026</b>TEKNOFEST entry</span>
+      </div>
+      <div class="lead-grid">
+        <div><h4>Taking the initiative</h4><p>Nobody assigned this project. I turned an idea I had in middle school into a working system and pitched it to judges.</p></div>
+        <div><h4>Rebuilding the team</h4><p>When my teammate graduated, I did not let the project stop: I formed a new three-person team to take it further.</p></div>
+        <div><h4>Dividing the work</h4><p>I lead planning and coordination, build the AI together with Çınar, and Ömer handles applications and outreach.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</div></div>
 <section class="st-bridge" id="next"><div class="wrap"><div class="st-k">Next</div><h2>University Courses</h2><p></p><a class="st-btn" href="courses-hub.html">Continue to University Courses →</a><a class="st-btn ghost" href="contact.html">Get in touch</a></div></section>
 <footer>© 2026 Alize Güngör · <a href="index.html">Home</a> · <a href="robotics-hub.html">Robotics</a> · <a href="interact.html">Interact</a> · <a href="research-hub.html">Research &amp; Internships</a> · <a href="courses-hub.html">University Courses</a> · <a href="leadership.html">Leadership</a> · <a href="contact.html">Contact</a></footer>
-<script src="js/menu.js?v=4" defer></script>
+<script src="js/menu.js?v=6" defer></script>
 <script src="js/story.js?v=1" defer></script>
+<script src="js/portfolio.js?v=1" defer></script>
 </body>
 </html>
