@@ -3,8 +3,8 @@
   var MENU = [
     { t: 'Home', h: 'index.html' },
     { t: 'Robotics', h: 'robotics-hub.html', k: [
-      ['Robot mechanisms &amp; CAD', 'robotics.html'],
-      ['X-SHARC leadership', 'robotics.html#xsharc-leadership']
+      ['Robot mechanisms &amp; CAD', 'robotics-hub.html#d-robotics'],
+      ['X-SHARC leadership', 'robotics-hub.html#xsharc-leadership']
     ] },
     { t: 'Interact', h: 'interact.html' },
     { t: 'Research &amp; Internships', h: 'research-hub.html', k: [
@@ -14,9 +14,9 @@
       ['LifeguardML', 'research-hub.html#d-lifeguardml']
     ] },
     { t: 'University Courses', h: 'courses-hub.html', k: [
-      ['All courses', 'courses.html'],
-      ['UCLA', 'ucla.html'],
-      ['ASU', 'asu.html']
+      ['All courses', 'courses-hub.html#d-courses'],
+      ['UCLA', 'courses-hub.html#d-ucla'],
+      ['ASU', 'courses-hub.html#d-asu']
     ] },
     { t: 'Leadership', h: 'leadership.html', k: [
       ['X-SHARC', 'leadership.html#xsharc-leadership'],
