@@ -6,21 +6,21 @@
       ['Robot mechanisms &amp; CAD', 'robotics.html'],
       ['X-SHARC leadership', 'robotics.html#xsharc-leadership']
     ] },
-    { t: 'Interact', h: 'interact.html' },
-    { t: 'Leadership', h: 'leadership.html', k: [
-      ['Digital Citizenship Community', 'dc.html'],
-      ['LifeguardML team', 'lifeguardml.html#lifeguardml-leadership']
+    { t: 'Research &amp; Internships', h: 'research-hub.html', k: [
+      ['Marmara research', 'research.html'],
+      ['IB Research', 'ib-research.html'],
+      ['Internships', 'internships.html'],
+      ['LifeguardML', 'lifeguardml.html']
     ] },
     { t: 'University Courses', h: 'courses-hub.html', k: [
       ['All courses', 'courses.html'],
       ['UCLA', 'ucla.html'],
       ['ASU', 'asu.html']
     ] },
-    { t: 'Research &amp; Internships', h: 'research-hub.html', k: [
-      ['Marmara research', 'research.html'],
-      ['IB Research', 'ib-research.html'],
-      ['Internships', 'internships.html'],
-      ['LifeguardML', 'lifeguardml.html']
+    { t: 'Interact', h: 'interact.html' },
+    { t: 'Leadership', h: 'leadership.html', k: [
+      ['Digital Citizenship Community', 'dc.html'],
+      ['LifeguardML team', 'lifeguardml.html#lifeguardml-leadership']
     ] },
     { t: 'Contact', h: 'contact.html' }
   ];
