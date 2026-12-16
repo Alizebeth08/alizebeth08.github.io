@@ -230,3 +230,8 @@ html{scroll-behavior:smooth}
 .pg-hero h1{color:#fff;font-size:clamp(40px,6vw,68px);margin:8px 0 12px}
 .pg-hero p{color:#E2EAF0;max-width:620px;font-size:18px}
 .st-bridge p:empty{display:none}
+/* classic (no snapping, no full-screen panels) */
+html:has(.st-classic){scroll-snap-type:none!important}
+.st-classic .st-card{min-height:0;scroll-snap-align:none;padding:64px 0 64px}
+.st-classic .st-next{display:none}
+.st-classic .st-vis.st-lead{max-height:none}
