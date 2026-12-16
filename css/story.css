@@ -154,3 +154,27 @@ html{scroll-behavior:smooth}
   .st-card.dark::after{background:rgba(15,30,51,.7)}
   .st-vis .st-inset{width:34%}
 }
+
+/* sticky layout: photo/CAD stage on the left changes as the text scrolls on the right */
+.sx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);position:relative;border-top:1px solid var(--line,#DDE3EB)}
+.sx-stage{position:sticky;top:64px;height:calc(100vh - 64px);overflow:hidden;background:#F5F7FA;background-image:linear-gradient(rgba(42,127,128,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(42,127,128,.06) 1px,transparent 1px);background-size:36px 36px}
+.sx-slide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:48px 56px;opacity:0;transition:opacity .6s ease;pointer-events:none}
+.sx-slide.on{opacity:1;pointer-events:auto}
+.sx-slide.has-bg{background:#0F1E33}
+.sx-slide.has-bg .st-bg,.sx-inline.has-bg .st-bg{opacity:.9}
+.sx-slide.has-bg::after,.sx-inline.has-bg::after{content:"";position:absolute;inset:0;background:rgba(15,30,51,.22);pointer-events:none}
+.sx-vis{position:relative;z-index:1;width:min(100%,520px)}
+.sx-vis .st-vis{max-height:min(72vh,540px)}
+.sx-slide.has-bg .st-vis{box-shadow:0 0 0 1px rgba(255,255,255,.15),0 24px 50px rgba(0,0,0,.45)}
+.sx-steps .st-card{min-height:calc(100vh - 64px);display:flex;flex-direction:column;justify-content:center;padding:60px 64px 90px;border-top:0;background:#fff}
+.sx-steps .st-card+.st-card{border-top:1px solid var(--line,#DDE3EB)}
+.sx-steps .st-txt{max-width:580px}
+.sx-inline{display:none}
+.st-ready .sx-steps .st-card .st-txt{transform:translateY(20px)}
+@media (max-width:900px){
+  .sx{display:block}
+  .sx-stage{display:none}
+  .sx-inline{display:flex;position:relative;justify-content:center;padding:22px;border-radius:20px;overflow:hidden;margin-bottom:24px;background:#F5F7FA}
+  .sx-inline.has-bg{background:#0F1E33}
+  .sx-steps .st-card{min-height:0;padding:40px 20px 76px}
+}

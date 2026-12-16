@@ -35,6 +35,7 @@
   });
   document.body.appendChild(dots);
   var links = [].slice.call(dots.children);
+  var slides = [].slice.call(document.querySelectorAll('.sx-slide'));
 
   if (io) {
     var seen = {};
@@ -46,6 +47,7 @@
       var keys = Object.keys(seen).map(Number);
       var cur = keys.length ? Math.min.apply(null, keys) : -1;
       links.forEach(function (l, i) { l.classList.toggle('cur', i === cur); });
+      if (cur >= 0) slides.forEach(function (sl, i) { sl.classList.toggle('on', i === cur); });
       dots.classList.toggle('on', cur >= 0);
     }, { rootMargin: '-45% 0px -50% 0px' });
     cards.forEach(function (c) { active.observe(c); });
