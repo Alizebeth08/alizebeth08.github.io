@@ -155,3 +155,38 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:14px}
 .zz-txt a.more{display:inline-block;margin-top:12px;font-weight:600;color:var(--teal);text-decoration:none}
 .zz-txt a.more:hover{text-decoration:underline}
 .year,.pill{font-family:"Space Grotesk",Inter,sans-serif}
+/* Interact: recognition spotlight */
+.rec-spot{background:linear-gradient(160deg,#0F1E33 0%,#163A4A 70%,#24707A 130%);color:#fff;padding:80px 0}
+.rec-k{font:700 12.5px Inter,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:#9FD8D9}
+.rec-spot h2{color:#fff;font-size:clamp(28px,3.4vw,40px);margin:8px 0 30px}
+.rec-grid{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:26px;align-items:stretch}
+.rec-pic{margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.4);min-height:440px}
+.rec-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;transition:transform .6s}
+.rec-pic:hover img{transform:scale(1.04)}
+.rec-pic figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 16px;background:linear-gradient(180deg,transparent,rgba(15,30,51,.92) 55%)}
+.rec-pic figcaption b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:18px}
+.rec-pic figcaption span{font-size:13px;color:#9FD8D9}
+.rec-list{display:flex;flex-direction:column;gap:12px;justify-content:center}
+.rec-list div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px 14px 56px;position:relative}
+.rec-list i{position:absolute;left:16px;top:14px;font-style:normal;font-size:24px}
+.rec-list b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:16px}
+.rec-list span{font-size:13px;color:#BFD3D8}
+/* Interact: biggest projects */
+.sig{background:#fff}
+.sig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sig-card{position:relative;display:block;border-radius:18px;padding:24px 24px 26px;color:#fff;text-decoration:none;overflow:hidden;transition:transform .25s,box-shadow .25s;box-shadow:0 12px 28px rgba(15,30,51,.14)}
+.sig-card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(15,30,51,.22);text-decoration:none}
+.sig-card i{font-style:normal;font-size:34px;display:block;margin-bottom:12px}
+.sig-card em{font-style:normal;font:700 11.5px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;opacity:.85}
+.sig-card h3{color:#fff;font-size:21px;line-height:1.2;margin:6px 0 8px}
+.sig-card p{font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.88);margin:0}
+.sig-card.big{grid-column:span 2;grid-row:span 2;padding:34px}
+.sig-card.big i{font-size:52px}.sig-card.big h3{font-size:30px}.sig-card.big p{font-size:16.5px;max-width:520px}
+.sig-n{display:inline-block;margin-top:18px;font:700 15px "Space Grotesk",Inter,sans-serif;background:rgba(255,255,255,.18);padding:6px 14px;border-radius:999px}
+.sig-card.c1{background:linear-gradient(150deg,#0F1E33,#24707A)}
+.sig-card.c2{background:linear-gradient(150deg,#C4572F,#EF8354)}
+.sig-card.c3{background:linear-gradient(150deg,#3D4E9C,#6F86D6)}
+.sig-card.c4{background:linear-gradient(150deg,#1F7A57,#3FA77A)}
+.sig-card.c5{background:linear-gradient(150deg,#7A3D8C,#B36BC4)}
+.sig-card.c6{background:linear-gradient(150deg,#2A7F80,#3FA7A8)}
+@media(max-width:900px){.rec-grid{grid-template-columns:1fr}.rec-pic{min-height:420px}.sig-grid{grid-template-columns:1fr}.sig-card.big{grid-column:auto;grid-row:auto}}
