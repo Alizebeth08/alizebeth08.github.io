@@ -249,3 +249,19 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:14px}
 /* bigger plaque photos: full row above the lists */
 @media(min-width:901px){.ach{grid-template-columns:1fr!important;gap:36px}.ach-pics{gap:24px}.ach-pics .rec-pic{min-height:640px}.ach-lists{grid-template-columns:1.15fr 1fr!important}}
 .ach-pics .rec-pic figcaption b{font-size:22px}.ach-pics .rec-pic figcaption span{font-size:14.5px}
+/* merged numbers section */
+.glance{background:#0F1E33!important;color:#fff;padding:80px 0}
+.glance .sec-h{color:#fff}
+.gl-top{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.15);border-bottom:1px solid rgba(255,255,255,.15);margin:26px 0 30px}
+.gl-top div{padding:26px 20px;border-left:1px solid rgba(255,255,255,.15)}
+.gl-top div:first-child{border-left:0;padding-left:0}
+.gl-top em{display:block;font:700 clamp(40px,5vw,62px) "Space Grotesk",Inter,sans-serif;font-style:normal;color:#9FD8D9;line-height:1}
+.gl-top span{display:block;margin-top:8px;font-size:15px;color:#C9D3E0}
+.glance .gl-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.glance .gl{display:block;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 14px;color:#fff;text-decoration:none;transition:background .2s,border-color .2s}
+.glance .gl:hover{background:rgba(63,167,168,.18);border-color:#3FA7A8}
+.glance .gl em{font:700 28px "Space Grotesk",Inter,sans-serif;color:#fff;margin:0 0 6px;display:block;font-style:normal}
+.glance .gl b{font-size:11px;color:#9FD8D9;margin-bottom:4px}
+.glance .gl span{font-size:12.5px;line-height:1.4;color:#C9D3E0;display:block}
+.gl-note{margin:18px 0 0;font-size:14px;color:#9FB0C4}
+@media(max-width:900px){.gl-top{grid-template-columns:1fr 1fr}.gl-top div:nth-child(3){border-left:0;padding-left:0}.glance .gl-grid{grid-template-columns:1fr 1fr}}
