@@ -296,3 +296,6 @@ body:has(.hero-sum) .pg-hero:has(.hero-sum)+.st-classic{background:transparent!i
 body:has(.hero-sum) .st-classic>.hub-detail{background:transparent!important;border-radius:0!important;overflow:visible!important}
 body:has(.hero-sum) .st-classic>.hub-detail>section:not(.cx-sec){background-color:#F7F9FB!important;border-radius:32px;margin:0 0 22px!important;border:0!important;box-shadow:0 24px 60px rgba(0,0,0,.35);overflow:hidden}
 body:has(.hero-sum) #d-ib #ib{background:#0F1E33 url(../img/story/bg-champs.jpg) center 35%/cover!important}
+body:has(.hero-sum) .st-classic>.hub-detail>section.lead-page{background:transparent!important;box-shadow:none!important;padding:0!important;border-radius:0}
+body:has(.hero-sum) .lead-page .wrap{max-width:1240px}
+body:has(.hero-sum) .lead-page .lead-box{margin:0 0 22px!important;border-radius:32px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
