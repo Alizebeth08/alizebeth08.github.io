@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="build" content="20261216104449">
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -34,5 +35,6 @@
 var m=document.querySelector('#contact .btn-primary');m.href='mailto:alizegungor08@gmail.com?subject='+encodeURIComponent('Request: full text of '+p);
 var r=document.getElementById('reqNote');r.textContent='';r.append('To receive the full text of my ');var b=document.createElement('b');b.textContent=p;r.append(b,', email me using the button below; the subject line is already filled in.');})();
 </script>
+<script>(function(){var b=document.querySelector('meta[name=build]');if(!b||!window.fetch)return;fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/<meta name="build" content="(\d+)"/);if(m&&m[1]!==b.content){location.replace(location.pathname+'?b='+m[1]+location.hash);}}).catch(function(){});})();</script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="build" content="20261216104449">
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -55,5 +56,6 @@
 <script src="js/menu.js?v=7" defer></script>
 <script src="js/story.js?v=1" defer></script>
 <script src="js/portfolio.js?v=1" defer></script>
+<script>(function(){var b=document.querySelector('meta[name=build]');if(!b||!window.fetch)return;fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/<meta name="build" content="(\d+)"/);if(m&&m[1]!==b.content){location.replace(location.pathname+'?b='+m[1]+location.hash);}}).catch(function(){});})();</script>
 </body>
 </html>
