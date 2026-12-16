@@ -280,3 +280,14 @@ body:has(.hero-sum){background-color:#0F1E33;background-size:cover;background-po
 body:has(.hero-sum) .pg-hero:has(.hero-sum){background-image:none!important;background:transparent}
 body:has(.hero-sum) .pg-hero:has(.hero-sum)+.st-classic{max-width:1240px;margin:-90px auto 60px;border-radius:32px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
 @media(max-width:1290px){body:has(.hero-sum) .pg-hero:has(.hero-sum)+.st-classic{margin-left:20px;margin-right:20px}}
+/* courses: no second photo, the page photo shows through */
+.cx-bg{display:none}
+.st-classic:has(.cx-sec){background:transparent!important;box-shadow:none!important;overflow:visible!important;border-radius:0!important;margin-top:0!important}
+.st-classic:has(.cx-sec) .cx-sec{background:transparent;padding-top:40px}
+.st-classic:has(.cx-sec) .cx-sec::before{background:linear-gradient(180deg,rgba(11,22,40,0),rgba(11,22,40,.25))}
+.st-classic:has(.cx-sec)>.hub-detail:not(:first-child){background:#F5F7FA}
+.st-classic:has(.cx-sec)>.hub-detail:nth-child(2){border-radius:32px 32px 0 0;overflow:hidden}
+body:has(.hero-sum)::before{content:"";position:fixed;inset:0;background:linear-gradient(90deg,rgba(15,30,51,.82),rgba(15,30,51,.55));pointer-events:none;z-index:0}
+body:has(.hero-sum) .pg-hero:has(.hero-sum)::before{display:none}
+body:has(.hero-sum) .pg-hero,body:has(.hero-sum) .st-classic,body:has(.hero-sum) .st-bridge,body:has(.hero-sum) .home-cta,body:has(.hero-sum) footer{position:relative;z-index:1}
+.st-classic:has(.cx-sec) .cx-sec::before{display:none}
