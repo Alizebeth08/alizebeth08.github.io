@@ -12,7 +12,7 @@
 .home-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
 
 .home-pic img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:40% center}
-.home-grid .choices.two{grid-template-columns:1fr}
+.home-grid .choices.five{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choices.five .choice{padding:16px 18px}.choices.five .choice h2{font-size:20px;margin:4px 0 4px}.choices.five .choice p{font-size:13.5px;margin:0}.choices.five .choice:last-child{grid-column:span 2}@media(max-width:600px){.home-grid .choices.five{grid-template-columns:1fr}.choices.five .choice:last-child{grid-column:auto}}
 .hero.home-hero{background:#0F1E33 url(img/home-bg.jpg?v=2) center 26%/cover no-repeat}
 .hero.home-hero::before{opacity:.3}
 .hero.home-hero::after{background:linear-gradient(90deg,rgba(15,30,51,.86) 0%,rgba(15,30,51,.62) 50%,rgba(15,30,51,.42) 100%)}
@@ -29,24 +29,17 @@
     <div class="eyebrow">Mechanical engineering applicant · IB Diploma 2027</div>
     <h1>Alize Güngör</h1>
     <p>I build things and I build teams. Choose where to start.</p>
-    <div class="choices two">
-      <a class="choice" href="portfolio.html">
-        <span class="num">01</span>
-        <h2>Technical Portfolio</h2>
-        <p>Competition robot mechanisms, interactive 3D CAD models, university engineering courses, IB research, internships and LifeguardML.</p>
-        <span class="go">Open portfolio →</span>
-      </a>
-      <a class="choice" href="leadership.html">
-        <span class="num">02</span>
-        <h2>Leadership</h2>
-        <p>From electronics member to captain and mentor of an FRC team, founder of an AI rescue project, and founding member and president of Türkiye’s first English-language Interact club.</p>
-        <span class="go">See leadership →</span>
-      </a>
+    <div class="choices five">
+      <a class="choice" href="robotics-hub.html"><span class="num">01</span><h2>Robotics</h2><p>Robot mechanisms, live 3D CAD models, and my FRC team from member to captain to mentor.</p></a>
+      <a class="choice" href="interact.html"><span class="num">02</span><h2>Interact</h2><p>Founding member and president of Türkiye’s first English-language Interact club; awards and projects.</p></a>
+      <a class="choice" href="leadership.html"><span class="num">03</span><h2>Leadership</h2><p>The Digital Citizenship Community I founded and the LifeguardML team I built.</p></a>
+      <a class="choice" href="courses-hub.html"><span class="num">04</span><h2>University Courses</h2><p>Courses with Prof. Berker, UCLA, ASU, Georgia Tech, Michigan and Edinburgh.</p></a>
+      <a class="choice" href="research-hub.html"><span class="num">05</span><h2>Research &amp; Internships</h2><p>A university research team, IB investigations, two internships and LifeguardML.</p></a>
     </div>
    </div>
    <figure class="hp home-pic" tabindex="0"><img src="img/home-robot.jpg" alt="Alize Güngör working on the electronics of an FRC robot"><figcaption class="hp-cap"><span class="hp-tag">X-SHARC · FRC Team #6838</span><p>Working inside the robot’s electronics, behind the polycarbonate panel.</p></figcaption></figure>
   </div>
 </header>
-<script src="js/menu.js?v=1" defer></script>
+<script src="js/menu.js?v=2" defer></script>
 </body>
 </html>

@@ -222,3 +222,11 @@ html{scroll-behavior:smooth}
 /* portfolio hero background photo */
 .hero#top{background:#0F1E33 url(../img/story/bg-xsharc.jpg) center 40%/cover no-repeat}
 .hero#top::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,30,51,.92) 0%,rgba(15,30,51,.75) 45%,rgba(15,30,51,.45) 100%);z-index:1;pointer-events:none}
+/* section hub hero */
+.pg-hero{position:relative;background-size:cover;background-position:center 40%;padding:120px 0 100px;color:#fff}
+.pg-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,30,51,.88),rgba(15,30,51,.5))}
+.pg-hero .wrap{position:relative}
+.pg-hero .eyebrow{color:#9FD8D9}
+.pg-hero h1{color:#fff;font-size:clamp(40px,6vw,68px);margin:8px 0 12px}
+.pg-hero p{color:#E2EAF0;max-width:620px;font-size:18px}
+.st-bridge p:empty{display:none}

@@ -2,21 +2,25 @@
 (function () {
   var MENU = [
     { t: 'Home', h: 'index.html' },
-    { t: 'Technical Portfolio', h: 'portfolio.html', k: [
-      ['Robotics', 'robotics.html'],
-      ['IB Research', 'ib-research.html'],
-      ['UCLA', 'ucla.html'],
-      ['ASU', 'asu.html'],
-      ['LifeguardML', 'lifeguardml.html'],
-      ['Research', 'research.html'],
-      ['Internships', 'internships.html'],
-      ['University Courses', 'courses.html']
+    { t: 'Robotics', h: 'robotics-hub.html', k: [
+      ['Robot mechanisms &amp; CAD', 'robotics.html'],
+      ['X-SHARC leadership', 'robotics.html#xsharc-leadership']
     ] },
+    { t: 'Interact', h: 'interact.html' },
     { t: 'Leadership', h: 'leadership.html', k: [
-      ['X-SHARC', 'robotics.html#xsharc-leadership'],
-      ['Interact', 'interact.html'],
       ['Digital Citizenship Community', 'dc.html'],
-      ['LifeguardML', 'lifeguardml.html#lifeguardml-leadership']
+      ['LifeguardML team', 'lifeguardml.html#lifeguardml-leadership']
+    ] },
+    { t: 'University Courses', h: 'courses-hub.html', k: [
+      ['All courses', 'courses.html'],
+      ['UCLA', 'ucla.html'],
+      ['ASU', 'asu.html']
+    ] },
+    { t: 'Research &amp; Internships', h: 'research-hub.html', k: [
+      ['Marmara research', 'research.html'],
+      ['IB Research', 'ib-research.html'],
+      ['Internships', 'internships.html'],
+      ['LifeguardML', 'lifeguardml.html']
     ] },
     { t: 'Contact', h: 'contact.html' }
   ];
