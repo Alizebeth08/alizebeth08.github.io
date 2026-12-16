@@ -275,3 +275,8 @@ html{scroll-snap-type:none!important}
 .pg-hero:has(.hero-sum)+.st-classic{position:relative;z-index:2;margin-top:-90px;background:#F5F7FA;border-radius:32px 32px 0 0;box-shadow:0 -20px 60px rgba(0,0,0,.35);overflow:hidden}
 .pg-hero:has(.hero-sum)+.st-classic>.hub-detail:first-child>section{border-top:0}
 @media(max-width:900px){.pg-hero:has(.hero-sum){background-attachment:scroll;min-height:0}}
+/* photo fixed behind the whole page; content floats over it */
+body:has(.hero-sum){background-color:#0F1E33;background-size:cover;background-position:center 40%;background-attachment:fixed}
+body:has(.hero-sum) .pg-hero:has(.hero-sum){background-image:none!important;background:transparent}
+body:has(.hero-sum) .pg-hero:has(.hero-sum)+.st-classic{max-width:1240px;margin:-90px auto 60px;border-radius:32px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+@media(max-width:1290px){body:has(.hero-sum) .pg-hero:has(.hero-sum)+.st-classic{margin-left:20px;margin-right:20px}}
