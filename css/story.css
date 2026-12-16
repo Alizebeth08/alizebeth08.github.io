@@ -260,3 +260,12 @@ html{scroll-snap-type:none!important}
 .cx-grid .r:hover .rd,.cx-grid .r:focus .rd{max-height:320px}
 @media(max-width:900px){.cx-grid .st-rows{grid-template-columns:1fr}}
 .cx-grid .r>span{flex:1 1 0;min-width:0}.cx-grid .r>em{flex:none;align-self:flex-start;margin-top:2px}
+/* IB research band with photo */
+#d-ib #ib{position:relative;background:#0F1E33 url(../img/story/bg-ib.jpg) center/cover fixed;padding:90px 0!important}
+#d-ib #ib::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,22,40,.82),rgba(11,22,40,.6) 30%,rgba(11,22,40,.78))}
+#d-ib #ib .wrap{position:relative}
+#d-ib #ib .sec-head .eyebrow{color:#9FD8D9}
+#d-ib #ib .sec-head h2{color:#fff}
+#d-ib #ib .sec-head p{color:#C9D3E0}
+#d-ib .ibr{box-shadow:0 20px 50px rgba(0,0,0,.35);border:0}
+@media(max-width:900px){#d-ib #ib{background-attachment:scroll}}
